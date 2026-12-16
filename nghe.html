@@ -46,6 +46,8 @@ main{padding-bottom:190px}
 </div></div>
 <audio id="au" preload="metadata"></audio>
 <script src="nghe/bai-19.js?v=1"></script>
+<script src="nghe/tu-18.js?v=1"></script>
+<script src="nghe/tu-19.js?v=1"></script>
 <script>
 const $=x=>document.getElementById(x),au=$("au");let B,C,N,KEY;
 const hetCau=k=>k<N-1?C[k+1].b:B.ket;
@@ -67,7 +69,7 @@ function ve(){const t=au.currentTime,k=dangO(t),c=C[k],pha=!c?"":t<c.ch?"hoi":t<
  $("vt").textContent=c?"Câu "+(k+1)+"/"+N:k<0?"Mở đầu":"Việc luyện thêm";
  $("lbl").textContent=c?"Câu "+(k+1):"";
  $("q").textContent=c?c.q:k<0?"Bấm Nghe để bắt đầu "+N+" câu.":"Ba việc luyện thêm sau buổi học.";
- $("dap").innerHTML=pha==="cho"?'<p class="cho">Tới lượt Sếp trả lời…</p>':pha==="dap"?'<ul class="dong">'+c.a.map(x=>"<li>"+x+"</li>").join("")+'</ul><div class="meo"><span>Mẹo nhớ</span>'+c.m+"</div>":"";
+ $("dap").innerHTML=pha==="cho"?'<p class="cho">Tới lượt Sếp trả lời…</p>':pha==="dap"?'<ul class="dong">'+c.a.map(x=>"<li>"+x+"</li>").join("")+'</ul>'+(c.m?'<div class="meo"><span>'+(B.nhan_m||"Mẹo nhớ")+"</span>"+c.m+"</div>":""):"";
  [...$("ds").children].forEach((b,i)=>b.className=i===k?"on":"");
  if("mediaSession"in navigator)navigator.mediaSession.metadata=new MediaMetadata({title:c?"Câu "+(k+1)+"/"+N:B.ten,artist:B.ten,album:"Ôn tiếng Anh KTN"})}
 au.ontimeupdate=()=>{if(lap>=0&&!au.seeking&&au.currentTime>=hetCau(lap)-.35)au.currentTime=C[lap].b;ve();if(au.currentTime>0)localStorage.setItem(KEY,au.currentTime)};
