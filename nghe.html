@@ -52,12 +52,12 @@ main{padding-bottom:190px}
 <div class="nut" style="margin-top:8px"><button id="lap" aria-pressed="false">Lặp câu này</button><button id="td">Tốc độ 1×</button></div>
 </div></div>
 <audio id="au" preload="metadata"></audio>
-<script src="nghe/bai-19.js?v=2"></script>
-<script src="nghe/tu-18.js?v=2"></script>
-<script src="nghe/tu-19.js?v=2"></script>
-<script src="nghe/tu-20.js?v=2"></script>
-<script src="nghe/tu-21.js?v=2"></script>
-<script src="nghe/tu-22.js?v=2"></script>
+<script src="nghe/bai-19.js?v=3"></script>
+<script src="nghe/tu-18.js?v=3"></script>
+<script src="nghe/tu-19.js?v=3"></script>
+<script src="nghe/tu-20.js?v=3"></script>
+<script src="nghe/tu-21.js?v=3"></script>
+<script src="nghe/tu-22.js?v=3"></script>
 <script>
 const $=x=>document.getElementById(x),au=$("au");let B,C,N,KEY;
 const hetCau=k=>k<N-1?C[k+1].b:B.ket;
@@ -68,7 +68,7 @@ function mo(x,phat){B=x;C=B.cau;N=C.length;KEY="ta-nghe-"+B.ma;cu="";boLap();loc
  [...$("bai").children].forEach((b,i)=>{b.className=BAI[i]===B?"on":"";b.setAttribute("aria-pressed",BAI[i]===B)});
  $("ten").textContent=B.ten;$("keo").max=B.dai;$("tai").href="nghe/"+B.ma+".mp3";
  $("ds").replaceChildren(...C.map((c,k)=>{const b=document.createElement("button");b.textContent=(k+1)+". "+c.q;b.onclick=()=>toi(k,true);return b}));
- $("play").textContent="Nghe";au.src="nghe/"+B.ma+".mp3?v=2";if(phat)au.play();ve()}
+ $("play").textContent="Nghe";au.src="nghe/"+B.ma+".mp3?v=3";if(phat)au.play();ve()}
 // -1 = lời mở đầu, N = phần việc luyện thêm
 const dangO=t=>{if(t>=B.ket)return N;let k=-1;C.forEach((c,i)=>{if(t>=c.b-.05)k=i});return k};
 function toi(k,phat){k=Math.max(0,Math.min(N,k));if(lap>=0){if(k<N)lap=k;else boLap()}au.currentTime=k<N?C[k].b:B.ket;if(phat)au.play();ve()}
@@ -79,7 +79,7 @@ function ve(){const t=au.currentTime,k=dangO(t),c=C[k],pha=!c?"":t<c.ch?"hoi":t<
  $("vt").textContent=c?"Câu "+(k+1)+"/"+N:k<0?"Mở đầu":"Việc luyện thêm";
  $("lbl").textContent=c?"Câu "+(k+1):"";
  $("q").textContent=c?c.q:k<0?"Bấm Nghe để bắt đầu "+N+" câu.":"Ba việc luyện thêm sau buổi học.";
- $("dap").innerHTML=pha==="cho"?'<p class="cho">Tới lượt Sếp trả lời…</p>':pha==="dap"?'<div class="hang"><div class="chu"><ul class="dong">'+c.a.map(x=>"<li>"+x+"</li>").join("")+'</ul>'+(c.bds?'<div class="bds"><span>Câu nghề đất</span><b>'+c.bds[0]+"</b><br>"+c.bds[1]+"</div>":"")+'</div>'+(c.anh?'<img class="anh" src="nghe/'+c.anh+'" alt="">':"")+'</div>'+(c.m?'<div class="meo"><span>'+(B.nhan_m||"Mẹo nhớ")+"</span>"+c.m+"</div>":""):"";
+ $("dap").innerHTML=pha==="cho"?'<p class="cho">Tới lượt Sếp trả lời…</p>':pha==="dap"?'<div class="hang"><div class="chu"><ul class="dong">'+c.a.map(x=>"<li>"+x+"</li>").join("")+'</ul>'+(c.bds?'<div class="bds"><span>Câu ví dụ bất động sản</span><b>'+c.bds[0]+"</b><br>"+c.bds[1]+"</div>":"")+'</div>'+(c.anh?'<img class="anh" src="nghe/'+c.anh+'" alt="">':"")+'</div>'+(c.m?'<div class="meo"><span>'+(B.nhan_m||"Mẹo nhớ")+"</span>"+c.m+"</div>":""):"";
  [...$("ds").children].forEach((b,i)=>b.className=i===k?"on":"");
  if("mediaSession"in navigator)navigator.mediaSession.metadata=new MediaMetadata({title:c?"Câu "+(k+1)+"/"+N:B.ten,artist:B.ten,album:"Ôn tiếng Anh KTN"})}
 au.ontimeupdate=()=>{if(lap>=0&&!au.seeking&&au.currentTime>=hetCau(lap)-.35)au.currentTime=C[lap].b;ve();if(au.currentTime>0)localStorage.setItem(KEY,au.currentTime)};

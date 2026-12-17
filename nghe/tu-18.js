@@ -1,8 +1,8 @@
 (window.BAI=window.BAI||[]).push({
  "ma": "tu-18",
  "ten": "Từ mới buổi 18 (571–620)",
- "dai": 1238.63,
- "ket": 1232.65,
+ "dai": 1280.63,
+ "ket": 1274.65,
  "nhan_m": "Cách dùng",
  "cau": [
   {
@@ -35,9 +35,9 @@
     "Sorry, I'm late. The client is waiting at the lot.",
     "(Xin lỗi, tôi đến muộn. Khách đang đợi ở lô đất.)"
    ],
-   "b": 38.07,
-   "ch": 41.4,
-   "d": 44.4
+   "b": 38.91,
+   "ch": 42.24,
+   "d": 45.24
   },
   {
    "q": "turn  /tɝːn/",
@@ -52,9 +52,9 @@
     "Turn right, and the land is next to the school.",
     "(Rẽ phải, lô đất nằm cạnh trường học.)"
    ],
-   "b": 62.29,
-   "ch": 65.66,
-   "d": 68.66
+   "b": 63.97,
+   "ch": 67.34,
+   "d": 70.34
   },
   {
    "q": "campaign  /kæmˈpeɪn/",
@@ -69,9 +69,9 @@
     "We are running an ad campaign for this project.",
     "(Chúng tôi đang chạy chiến dịch quảng cáo cho dự án này.)"
    ],
-   "b": 87.9,
-   "ch": 91.57,
-   "d": 94.57
+   "b": 90.42,
+   "ch": 94.09,
+   "d": 97.09
   },
   {
    "q": "sit  /sɪt/",
@@ -86,9 +86,9 @@
     "Let's sit down and talk about the price.",
     "(Chúng ta ngồi xuống bàn về giá nhé.)"
    ],
-   "b": 113.02,
-   "ch": 116.59,
-   "d": 119.59
+   "b": 116.38,
+   "ch": 119.95,
+   "d": 122.95
   },
   {
    "q": "feel  /fiːl/",
@@ -103,9 +103,9 @@
     "The buyer feels happy with this location.",
     "(Người mua cảm thấy hài lòng với vị trí này.)"
    ],
-   "b": 134.14,
-   "ch": 137.76,
-   "d": 140.76
+   "b": 138.34,
+   "ch": 141.96,
+   "d": 144.96
   },
   {
    "q": "carry  /ˈker.i/",
@@ -120,9 +120,9 @@
     "Please carry the red book when you come.",
     "(Anh nhớ mang sổ đỏ khi đến nhé.)"
    ],
-   "b": 156.98,
-   "ch": 160.28,
-   "d": 163.28
+   "b": 162.02,
+   "ch": 165.32,
+   "d": 168.32
   },
   {
    "q": "anywhere  /ˈen.i.wer/",
@@ -137,9 +137,9 @@
     "You can't find a lot this cheap anywhere else.",
     "(Anh không tìm được lô nào rẻ thế này ở bất cứ đâu khác.)"
    ],
-   "b": 180.62,
-   "ch": 184.11,
-   "d": 187.11
+   "b": 186.5,
+   "ch": 189.99,
+   "d": 192.99
   },
   {
    "q": "until  /ənˈtɪl/",
@@ -154,9 +154,9 @@
     "The price stays the same until Friday.",
     "(Giá giữ nguyên cho đến thứ Sáu.)"
    ],
-   "b": 205.66,
-   "ch": 209.08,
-   "d": 212.08
+   "b": 212.38,
+   "ch": 215.8,
+   "d": 218.8
   },
   {
    "q": "pretty  /ˈprɪt̬.i/",
@@ -171,9 +171,9 @@
     "This lot is pretty big for the price.",
     "(Lô này khá rộng so với giá tiền.)"
    ],
-   "b": 229.21,
-   "ch": 232.47,
-   "d": 235.47
+   "b": 236.77,
+   "ch": 240.03,
+   "d": 243.03
   },
   {
    "q": "concentrate  /ˈkɑːn.sən.treɪt/",
@@ -188,9 +188,9 @@
     "Concentrate on the land near the main road.",
     "(Hãy tập trung vào đất gần đường lớn.)"
    ],
-   "b": 253.14,
-   "ch": 257.04,
-   "d": 260.04
+   "b": 261.54,
+   "ch": 265.44,
+   "d": 268.44
   },
   {
    "q": "delay  /dɪˈleɪ/",
@@ -205,9 +205,9 @@
     "The bank delayed the loan for a week.",
     "(Ngân hàng trì hoãn khoản vay một tuần.)"
    ],
-   "b": 278.24,
-   "ch": 281.85,
-   "d": 284.85
+   "b": 287.48,
+   "ch": 291.09,
+   "d": 294.09
   },
   {
    "q": "countryside  /ˈkʌn.tri.saɪd/",
@@ -222,9 +222,9 @@
     "Many people want land in the countryside now.",
     "(Giờ nhiều người muốn mua đất ở vùng quê.)"
    ],
-   "b": 301.85,
-   "ch": 305.92,
-   "d": 308.92
+   "b": 311.93,
+   "ch": 316.0,
+   "d": 319.0
   },
   {
    "q": "find  /faɪnd/",
@@ -239,9 +239,9 @@
     "I found a good lot for you.",
     "(Tôi đã tìm được một lô đẹp cho anh.)"
    ],
-   "b": 328.01,
-   "ch": 331.36,
-   "d": 334.36
+   "b": 338.93,
+   "ch": 342.28,
+   "d": 345.28
   },
   {
    "q": "better  /ˈbet̬.ɚ/",
@@ -256,9 +256,9 @@
     "This lot has a better road than that one.",
     "(Lô này có đường tốt hơn lô kia.)"
    ],
-   "b": 349.86,
-   "ch": 353.26,
-   "d": 356.26
+   "b": 361.62,
+   "ch": 365.02,
+   "d": 368.02
   },
   {
    "q": "enjoy  /ɪnˈdʒɔɪ/",
@@ -273,9 +273,9 @@
     "You can enjoy fresh air on this land.",
     "(Anh có thể tận hưởng không khí trong lành trên mảnh đất này.)"
    ],
-   "b": 372.42,
-   "ch": 376.21,
-   "d": 379.21
+   "b": 385.02,
+   "ch": 388.81,
+   "d": 391.81
   },
   {
    "q": "holiday  /ˈhɑː.lə.deɪ/",
@@ -290,9 +290,9 @@
     "Land prices often go up after the holiday.",
     "(Giá đất hay tăng sau kỳ nghỉ lễ.)"
    ],
-   "b": 396.85,
-   "ch": 400.52,
-   "d": 403.52
+   "b": 410.29,
+   "ch": 413.96,
+   "d": 416.96
   },
   {
    "q": "despite  /dɪˈspaɪt/",
@@ -307,9 +307,9 @@
     "Despite the rain, the client came to see the land.",
     "(Mặc dù trời mưa, khách vẫn đến xem đất.)"
    ],
-   "b": 421.82,
-   "ch": 425.51,
-   "d": 428.51
+   "b": 436.1,
+   "ch": 439.79,
+   "d": 442.79
   },
   {
    "q": "sweater  /ˈswet̬.ɚ/",
@@ -324,9 +324,9 @@
     "Wear a sweater when we visit the hill land.",
     "(Mặc áo len khi mình đi xem đất đồi nhé.)"
    ],
-   "b": 448.84,
-   "ch": 452.88,
-   "d": 455.88
+   "b": 463.96,
+   "ch": 468.0,
+   "d": 471.0
   },
   {
    "q": "decide  /dɪˈsaɪd/",
@@ -341,9 +341,9 @@
     "Take your time to decide.",
     "(Anh cứ thong thả mà quyết định.)"
    ],
-   "b": 473.34,
-   "ch": 477.08,
-   "d": 480.08
+   "b": 489.3,
+   "ch": 493.04,
+   "d": 496.04
   },
   {
    "q": "chance  /tʃæns/",
@@ -358,9 +358,9 @@
     "This is a good chance to buy land.",
     "(Đây là cơ hội tốt để mua đất.)"
    ],
-   "b": 495.23,
-   "ch": 499.2,
-   "d": 502.2
+   "b": 512.03,
+   "ch": 516.0,
+   "d": 519.0
   },
   {
    "q": "immediately  /ɪˈmiː.di.ət.li/",
@@ -375,9 +375,9 @@
     "Call me immediately if the owner lowers the price.",
     "(Gọi tôi ngay lập tức nếu chủ nhà hạ giá.)"
    ],
-   "b": 519.36,
-   "ch": 523.41,
-   "d": 526.41
+   "b": 537.0,
+   "ch": 541.05,
+   "d": 544.05
   },
   {
    "q": "life  /laɪf/",
@@ -392,9 +392,9 @@
     "A house with a garden makes life better.",
     "(Nhà có vườn làm cuộc sống tốt hơn.)"
    ],
-   "b": 545.44,
-   "ch": 549.33,
-   "d": 552.33
+   "b": 563.92,
+   "ch": 567.81,
+   "d": 570.81
   },
   {
    "q": "meet  /miːt/",
@@ -409,9 +409,9 @@
     "Let's meet at the land at nine o'clock.",
     "(Mình gặp nhau ở lô đất lúc chín giờ nhé.)"
    ],
-   "b": 568.88,
-   "ch": 572.64,
-   "d": 575.64
+   "b": 588.2,
+   "ch": 591.96,
+   "d": 594.96
   },
   {
    "q": "health  /helθ/",
@@ -426,9 +426,9 @@
     "Fresh air near the lake is good for your health.",
     "(Không khí trong lành gần hồ tốt cho sức khỏe.)"
    ],
-   "b": 591.28,
-   "ch": 594.67,
-   "d": 597.67
+   "b": 611.44,
+   "ch": 614.83,
+   "d": 617.83
   },
   {
    "q": "human  /ˈhjuː.mən/",
@@ -443,9 +443,9 @@
     "A human agent explains better than a website.",
     "(Người môi giới thật giải thích dễ hiểu hơn trang mạng.)"
    ],
-   "b": 614.5,
-   "ch": 618.32,
-   "d": 621.32
+   "b": 635.5,
+   "ch": 639.32,
+   "d": 642.32
   },
   {
    "q": "robot  /ˈroʊ.bɑːt/",
@@ -460,9 +460,9 @@
     "A robot can't show you the land like I can.",
     "(Người máy không dẫn anh đi xem đất được như tôi.)"
    ],
-   "b": 640.7,
-   "ch": 644.48,
-   "d": 647.48
+   "b": 662.54,
+   "ch": 666.32,
+   "d": 669.32
   },
   {
    "q": "intelligent  /ɪnˈtel.ə.dʒənt/",
@@ -477,9 +477,9 @@
     "An intelligent buyer checks the papers first.",
     "(Người mua thông minh kiểm tra giấy tờ trước.)"
    ],
-   "b": 666.78,
-   "ch": 670.92,
-   "d": 673.92
+   "b": 689.46,
+   "ch": 693.6,
+   "d": 696.6
   },
   {
    "q": "employee  /ɪmˈplɔɪ.iː/",
@@ -494,9 +494,9 @@
     "Our employees show land every weekend.",
     "(Nhân viên của chúng tôi dẫn khách xem đất mỗi cuối tuần.)"
    ],
-   "b": 692.27,
-   "ch": 696.42,
-   "d": 699.42
+   "b": 715.79,
+   "ch": 719.94,
+   "d": 722.94
   },
   {
    "q": "carefully  /ˈker.fəl.i/",
@@ -511,9 +511,9 @@
     "Read the contract carefully before you sign.",
     "(Đọc hợp đồng cẩn thận trước khi ký.)"
    ],
-   "b": 719.02,
-   "ch": 722.58,
-   "d": 725.58
+   "b": 743.38,
+   "ch": 746.94,
+   "d": 749.94
   },
   {
    "q": "player  /ˈpleɪ.ɚ/",
@@ -528,9 +528,9 @@
     "He is a big player in the land market.",
     "(Ông ấy là một tay chơi lớn trên thị trường đất.)"
    ],
-   "b": 743.11,
-   "ch": 746.69,
-   "d": 749.69
+   "b": 768.31,
+   "ch": 771.89,
+   "d": 774.89
   },
   {
    "q": "basketball  /ˈbæs.kɪt.bɑːl/",
@@ -545,9 +545,9 @@
     "The lot is next to a basketball court.",
     "(Lô đất ở cạnh một sân bóng rổ.)"
    ],
-   "b": 768.23,
-   "ch": 772.32,
-   "d": 775.32
+   "b": 794.27,
+   "ch": 798.36,
+   "d": 801.36
   },
   {
    "q": "among  /əˈmʌŋ/",
@@ -562,9 +562,9 @@
     "This lot is among the cheapest in the area.",
     "(Lô này nằm trong số rẻ nhất khu vực.)"
    ],
-   "b": 791.18,
-   "ch": 794.96,
-   "d": 797.96
+   "b": 818.06,
+   "ch": 821.84,
+   "d": 824.84
   },
   {
    "q": "anyone  /ˈen.i.wʌn/",
@@ -579,9 +579,9 @@
     "Has anyone called about the land in Thanh Xuan?",
     "(Có ai gọi hỏi về lô đất ở Thanh Xuân chưa?)"
    ],
-   "b": 816.15,
-   "ch": 819.88,
-   "d": 822.88
+   "b": 843.87,
+   "ch": 847.6,
+   "d": 850.6
   },
   {
    "q": "cook  /kʊk/",
@@ -596,9 +596,9 @@
     "There is a big kitchen, so you can cook for the whole family.",
     "(Có bếp rộng nên anh nấu cho cả nhà được.)"
    ],
-   "b": 841.78,
-   "ch": 845.01,
-   "d": 848.01
+   "b": 870.34,
+   "ch": 873.57,
+   "d": 876.57
   },
   {
    "q": "call  /kɑːl/",
@@ -613,9 +613,9 @@
     "Call me when you want to see the land.",
     "(Gọi cho tôi khi anh muốn xem đất.)"
    ],
-   "b": 868.03,
-   "ch": 871.7,
-   "d": 874.7
+   "b": 897.43,
+   "ch": 901.1,
+   "d": 904.1
   },
   {
    "q": "cry  /kraɪ/",
@@ -630,9 +630,9 @@
     "Don't cry over the lot you missed. Another one will come.",
     "(Đừng tiếc lô đã lỡ. Sẽ có lô khác.)"
    ],
-   "b": 891.72,
-   "ch": 895.43,
-   "d": 898.43
+   "b": 921.96,
+   "ch": 925.67,
+   "d": 928.67
   },
   {
    "q": "buy  /baɪ/",
@@ -647,9 +647,9 @@
     "Buy land where people want to live.",
     "(Hãy mua đất ở nơi người ta muốn sống.)"
    ],
-   "b": 916.04,
-   "ch": 919.69,
-   "d": 922.69
+   "b": 947.12,
+   "ch": 950.77,
+   "d": 953.77
   },
   {
    "q": "difficult  /ˈdɪf.ə.kəlt/",
@@ -664,9 +664,9 @@
     "It is difficult to find a cheap lot near the city.",
     "(Khó tìm được lô rẻ gần thành phố.)"
    ],
-   "b": 938.89,
-   "ch": 943.2,
-   "d": 946.2
+   "b": 970.81,
+   "ch": 975.12,
+   "d": 978.12
   },
   {
    "q": "careful  /ˈker.fəl/",
@@ -681,9 +681,9 @@
     "Be careful with land that has no red book.",
     "(Cẩn thận với đất chưa có sổ đỏ.)"
    ],
-   "b": 963.24,
-   "ch": 966.81,
-   "d": 969.81
+   "b": 996.0,
+   "ch": 999.57,
+   "d": 1002.57
   },
   {
    "q": "finish  /ˈfɪn.ɪʃ/",
@@ -698,9 +698,9 @@
     "We finished the paperwork in one week.",
     "(Chúng tôi làm xong giấy tờ trong một tuần.)"
    ],
-   "b": 984.54,
-   "ch": 988.72,
-   "d": 991.72
+   "b": 1018.14,
+   "ch": 1022.32,
+   "d": 1025.32
   },
   {
    "q": "happiness  /ˈhæp.i.nəs/",
@@ -715,9 +715,9 @@
     "A home of your own brings happiness.",
     "(Có nhà của riêng mình mang lại hạnh phúc.)"
    ],
-   "b": 1009.95,
-   "ch": 1014.21,
-   "d": 1017.21
+   "b": 1044.39,
+   "ch": 1048.65,
+   "d": 1051.65
   },
   {
    "q": "instruction  /ɪnˈstrʌk.ʃən/",
@@ -732,9 +732,9 @@
     "Follow my instructions to find the land.",
     "(Làm theo chỉ dẫn của tôi để tìm đến lô đất.)"
    ],
-   "b": 1034.81,
-   "ch": 1039.19,
-   "d": 1042.19
+   "b": 1070.09,
+   "ch": 1074.47,
+   "d": 1077.47
   },
   {
    "q": "mistake  /mɪˈsteɪk/",
@@ -749,9 +749,9 @@
     "Buying without seeing the land is a big mistake.",
     "(Mua mà không xem đất là một sai lầm lớn.)"
    ],
-   "b": 1060.46,
-   "ch": 1064.39,
-   "d": 1067.39
+   "b": 1096.58,
+   "ch": 1100.51,
+   "d": 1103.51
   },
   {
    "q": "inform  /ɪnˈfɔːrm/",
@@ -766,9 +766,9 @@
     "I will inform you when the price changes.",
     "(Tôi sẽ báo anh khi giá thay đổi.)"
    ],
-   "b": 1084.93,
-   "ch": 1089.0,
-   "d": 1092.0
+   "b": 1121.89,
+   "ch": 1125.96,
+   "d": 1128.96
   },
   {
    "q": "prepare  /prɪˈper/",
@@ -783,9 +783,9 @@
     "Prepare your ID card for the contract.",
     "(Chuẩn bị căn cước cho hợp đồng nhé.)"
    ],
-   "b": 1111.95,
-   "ch": 1115.93,
-   "d": 1118.93
+   "b": 1149.75,
+   "ch": 1153.73,
+   "d": 1156.73
   },
   {
    "q": "student  /ˈstuː.dənt/",
@@ -800,9 +800,9 @@
     "This area has many students, so rooms rent fast.",
     "(Khu này nhiều sinh viên nên phòng cho thuê nhanh.)"
    ],
-   "b": 1135.16,
-   "ch": 1139.28,
-   "d": 1142.28
+   "b": 1173.8,
+   "ch": 1177.92,
+   "d": 1180.92
   },
   {
    "q": "remind  /rɪˈmaɪnd/",
@@ -817,9 +817,9 @@
     "Please remind me to call the owner.",
     "(Nhắc tôi gọi cho chủ đất nhé.)"
    ],
-   "b": 1160.99,
-   "ch": 1165.01,
-   "d": 1168.01
+   "b": 1200.47,
+   "ch": 1204.49,
+   "d": 1207.49
   },
   {
    "q": "client  /ˈklaɪ.ənt/",
@@ -834,9 +834,9 @@
     "My client wants a lot near the main road.",
     "(Khách của tôi muốn một lô gần đường lớn.)"
    ],
-   "b": 1183.68,
-   "ch": 1187.77,
-   "d": 1190.77
+   "b": 1224.0,
+   "ch": 1228.09,
+   "d": 1231.09
   },
   {
    "q": "team  /tiːm/",
@@ -851,9 +851,9 @@
     "Our team sold ten lots this month.",
     "(Nhóm chúng tôi bán được mười lô tháng này.)"
    ],
-   "b": 1208.54,
-   "ch": 1211.87,
-   "d": 1214.87
+   "b": 1249.7,
+   "ch": 1253.03,
+   "d": 1256.03
   }
  ]
 });
