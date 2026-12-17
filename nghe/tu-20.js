@@ -1,8 +1,8 @@
 (window.BAI=window.BAI||[]).push({
  "ma": "tu-20",
  "ten": "Từ mới buổi 20 (671–720)",
- "dai": 838.73,
- "ket": 832.17,
+ "dai": 1247.82,
+ "ket": 1241.26,
  "nhan_m": "Cách dùng",
  "cau": [
   {
@@ -13,6 +13,11 @@
     "(Sự chăm chỉ dẫn đến thành công.)"
    ],
    "m": "lead to success: dẫn tới thành công. · a big success: thành công lớn. · Tính từ: successful. Động từ: succeed.",
+   "anh": "anh/671.webp",
+   "bds": [
+    "The success of the project brings more buyers.",
+    "(Dự án thành công kéo thêm người mua.)"
+   ],
    "b": 13.65,
    "ch": 17.43,
    "d": 20.43
@@ -25,9 +30,14 @@
     "(Chính sách mới có một tác động lớn.)"
    ],
    "m": "have an impact on + N: có tác động đến. · a big / positive impact: tác động lớn / tích cực. · impact + N (động từ): ảnh hưởng tới.",
-   "b": 29.84,
-   "ch": 33.59,
-   "d": 36.59
+   "anh": "anh/672.webp",
+   "bds": [
+    "The new bridge has a big impact on land prices.",
+    "(Cây cầu mới tác động lớn đến giá đất.)"
+   ],
+   "b": 38.65,
+   "ch": 42.4,
+   "d": 45.4
   },
   {
    "q": "climate  /ˈklaɪ.mət/",
@@ -37,9 +47,14 @@
     "(Khí hậu đang thay đổi.)"
    ],
    "m": "climate change: biến đổi khí hậu. · a hot / mild climate: khí hậu nóng / ôn hoà. · the business climate: tình hình kinh doanh.",
-   "b": 48.88,
-   "ch": 52.39,
-   "d": 55.39
+   "anh": "anh/673.webp",
+   "bds": [
+    "The market climate is better now.",
+    "(Bầu không khí thị trường giờ đã khá hơn.)"
+   ],
+   "b": 66.75,
+   "ch": 70.26,
+   "d": 73.26
   },
   {
    "q": "remain  /rɪˈmeɪn/",
@@ -49,9 +64,14 @@
     "(Một số câu hỏi vẫn chưa được trả lời.)"
    ],
    "m": "remain + tính từ: vẫn (remain calm). · the remaining + N: phần còn lại. · Gần nghĩa: stay.",
-   "b": 64.35,
-   "ch": 67.91,
-   "d": 70.91
+   "anh": "anh/674.webp",
+   "bds": [
+    "Prices remain high near the city.",
+    "(Giá vẫn cao ở gần thành phố.)"
+   ],
+   "b": 89.97,
+   "ch": 93.53,
+   "d": 96.53
   },
   {
    "q": "method  /ˈmeθ.əd/",
@@ -61,9 +81,14 @@
     "(Phương pháp tốt nhất là gì?)"
    ],
    "m": "a method of + V-ing: phương pháp làm gì. · payment method: phương thức thanh toán. · a new / simple method: cách mới / đơn giản.",
-   "b": 82.43,
-   "ch": 86.04,
-   "d": 89.04
+   "anh": "anh/675.webp",
+   "bds": [
+    "My method is simple: see the land, then check the papers.",
+    "(Cách của tôi đơn giản: xem đất rồi kiểm giấy tờ.)"
+   ],
+   "b": 115.69,
+   "ch": 119.3,
+   "d": 122.3
   },
   {
    "q": "approach  /əˈproʊtʃ/",
@@ -73,9 +98,14 @@
     "(Họ đã tiếp cận chúng tôi để xin giúp đỡ.)"
    ],
    "m": "approach + người/nơi (không có \"to\"): approach the house. · a new approach to + N: cách tiếp cận mới với. · Tet is approaching: Tết đang đến gần.",
-   "b": 97.22,
-   "ch": 101.06,
-   "d": 104.06
+   "anh": "anh/676.webp",
+   "bds": [
+    "Buyers have a new approach: they buy land near jobs.",
+    "(Người mua có cách tiếp cận mới: mua đất gần chỗ làm.)"
+   ],
+   "b": 141.62,
+   "ch": 145.46,
+   "d": 148.46
   },
   {
    "q": "problem  /ˈprɑː.bləm/",
@@ -85,9 +115,14 @@
     "(Chúng ta có một vấn đề.)"
    ],
    "m": "have a problem with + N: gặp vấn đề với. · solve a problem: giải quyết vấn đề. · No problem: Không sao.",
-   "b": 115.67,
-   "ch": 119.13,
-   "d": 122.13
+   "anh": "anh/677.webp",
+   "bds": [
+    "There is no problem with the papers.",
+    "(Giấy tờ không có vấn đề gì.)"
+   ],
+   "b": 170.48,
+   "ch": 173.94,
+   "d": 176.94
   },
   {
    "q": "significantly  /sɪɡˈnɪf.ə.kənt.li/",
@@ -97,9 +132,14 @@
     "(Giá cả đã tăng đáng kể.)"
    ],
    "m": "increase / drop significantly: tăng / giảm đáng kể. · significantly + so sánh hơn: significantly cheaper. · Tính từ: significant.",
-   "b": 130.32,
-   "ch": 134.48,
-   "d": 137.48
+   "anh": "anh/678.webp",
+   "bds": [
+    "Prices went up significantly after the new road.",
+    "(Giá tăng đáng kể sau khi có đường mới.)"
+   ],
+   "b": 192.43,
+   "ch": 196.59,
+   "d": 199.59
   },
   {
    "q": "outcome  /ˈaʊt.kʌm/",
@@ -109,9 +149,14 @@
     "(Kết quả của cuộc họp là gì?)"
    ],
    "m": "the outcome of + N: kết quả của. · a good / final outcome: kết quả tốt / cuối cùng. · Gần nghĩa: result.",
-   "b": 147.01,
-   "ch": 150.65,
-   "d": 153.65
+   "anh": "anh/679.webp",
+   "bds": [
+    "The outcome of the auction was good for us.",
+    "(Kết quả buổi đấu giá tốt cho chúng tôi.)"
+   ],
+   "b": 218.87,
+   "ch": 222.51,
+   "d": 225.51
   },
   {
    "q": "mention  /ˈmen.ʃən/",
@@ -121,9 +166,14 @@
     "(Anh ấy có nhắc đến tên tôi không?)"
    ],
    "m": "mention + N (không có \"about\"): mention the price. · mention that + mệnh đề. · Don't mention it: Không có gì (đáp lời cảm ơn).",
-   "b": 162.19,
-   "ch": 165.7,
-   "d": 168.7
+   "anh": "anh/680.webp",
+   "bds": [
+    "The owner didn't mention the road plan.",
+    "(Chủ đất không nhắc đến quy hoạch đường.)"
+   ],
+   "b": 242.63,
+   "ch": 246.14,
+   "d": 249.14
   },
   {
    "q": "pretend  /prɪˈtend/",
@@ -133,9 +183,14 @@
     "(Anh ấy giả vờ ngủ.)"
    ],
    "m": "pretend to + V: giả vờ làm gì. · pretend that + mệnh đề. · pretend to be + tính từ / N.",
-   "b": 178.08,
-   "ch": 181.88,
-   "d": 184.88
+   "anh": "anh/681.webp",
+   "bds": [
+    "Don't pretend the land is bigger than it is.",
+    "(Đừng làm bộ là lô đất rộng hơn thực tế.)"
+   ],
+   "b": 266.28,
+   "ch": 270.08,
+   "d": 273.08
   },
   {
    "q": "unfair  /ʌnˈfer/",
@@ -145,9 +200,14 @@
     "(Điều đó không công bằng!)"
    ],
    "m": "That's unfair!: Thật bất công! · unfair to + người: bất công với ai. · Trái nghĩa: fair.",
-   "b": 193.2,
-   "ch": 197.23,
-   "d": 200.23
+   "anh": "anh/682.webp",
+   "bds": [
+    "That price is unfair to the buyer.",
+    "(Giá đó không công bằng với người mua.)"
+   ],
+   "b": 290.1,
+   "ch": 294.13,
+   "d": 297.13
   },
   {
    "q": "valuable  /ˈvæl.jə.bəl/",
@@ -157,9 +217,14 @@
     "(Đây là một bức tranh có giá trị.)"
    ],
    "m": "a valuable painting / lesson: bức tranh / bài học quý. · valuables (danh từ số nhiều): đồ quý giá. · Danh từ gốc: value.",
-   "b": 206.92,
-   "ch": 210.71,
-   "d": 213.71
+   "anh": "anh/683.webp",
+   "bds": [
+    "Land near water is very valuable.",
+    "(Đất gần mặt nước rất có giá trị.)"
+   ],
+   "b": 311.56,
+   "ch": 315.35,
+   "d": 318.35
   },
   {
    "q": "protest  /ˈproʊ.test/ (danh từ) · /prəˈtest/",
@@ -169,9 +234,14 @@
     "(Họ đã tổ chức một cuộc biểu tình chống lại luật mới.)"
    ],
    "m": "hold a protest against + N: biểu tình chống. · protest against + N: phản đối. · Danh từ nhấn âm 1, động từ nhấn âm 2.",
-   "b": 223.15,
-   "ch": 227.21,
-   "d": 230.21
+   "anh": "anh/684.webp",
+   "bds": [
+    "People protested against the new factory.",
+    "(Người dân phản đối nhà máy mới.)"
+   ],
+   "b": 335.72,
+   "ch": 339.78,
+   "d": 342.78
   },
   {
    "q": "learn  /lɝːn/",
@@ -181,9 +251,14 @@
     "(Tôi muốn học tiếng Tây Ban Nha.)"
    ],
    "m": "learn + môn / kỹ năng: học cái gì. · learn to + V: học làm gì. · learn from + N: học hỏi từ.",
-   "b": 244.09,
-   "ch": 247.72,
-   "d": 250.72
+   "anh": "anh/685.webp",
+   "bds": [
+    "I learn something new from every client.",
+    "(Tôi học được điều mới từ mỗi khách hàng.)"
+   ],
+   "b": 364.61,
+   "ch": 368.24,
+   "d": 371.24
   },
   {
    "q": "academic  /ˌæk.əˈdem.ɪk/",
@@ -193,9 +268,14 @@
     "(Đây là một tạp chí học thuật.)"
    ],
    "m": "academic year: năm học. · academic journal: tạp chí học thuật. · academic results: kết quả học tập.",
-   "b": 259.43,
-   "ch": 263.64,
-   "d": 266.64
+   "anh": "anh/686.webp",
+   "bds": [
+    "The new university brings academic buyers to the area.",
+    "(Trường đại học mới kéo giới học thuật đến mua đất trong khu.)"
+   ],
+   "b": 388.42,
+   "ch": 392.63,
+   "d": 395.63
   },
   {
    "q": "file  /faɪl/",
@@ -205,9 +285,14 @@
     "(Tôi cần sắp xếp các tệp hồ sơ này.)"
    ],
    "m": "a file / files: tập hồ sơ, tệp máy tính. · file a complaint: nộp đơn khiếu nại. · send a file: gửi tệp.",
-   "b": 275.31,
-   "ch": 278.74,
-   "d": 281.74
+   "anh": "anh/687.webp",
+   "bds": [
+    "I keep a file for every lot.",
+    "(Tôi giữ một bộ hồ sơ cho mỗi lô đất.)"
+   ],
+   "b": 414.84,
+   "ch": 418.27,
+   "d": 421.27
   },
   {
    "q": "divide  /dɪˈvaɪd/",
@@ -217,9 +302,14 @@
     "(Chia chiếc bánh thành các phần bằng nhau.)"
    ],
    "m": "divide + N + into + phần: chia thành. · divide + N + between / among: chia cho. · Danh từ: division.",
-   "b": 294.13,
-   "ch": 297.75,
-   "d": 300.75
+   "anh": "anh/688.webp",
+   "bds": [
+    "The owner divided the land into three lots.",
+    "(Chủ đất chia mảnh đất thành ba lô.)"
+   ],
+   "b": 441.37,
+   "ch": 444.99,
+   "d": 447.99
   },
   {
    "q": "cable  /ˈkeɪ.bəl/",
@@ -229,9 +319,14 @@
     "(Tôi cần một sợi cáp mới.)"
    ],
    "m": "a phone / power cable: dây sạc / dây điện. · cable TV: truyền hình cáp. · underground cable: cáp ngầm.",
-   "b": 311.38,
-   "ch": 314.97,
-   "d": 317.97
+   "anh": "anh/689.webp",
+   "bds": [
+    "The power cable runs along the road.",
+    "(Dây cáp điện chạy dọc con đường.)"
+   ],
+   "b": 466.9,
+   "ch": 470.49,
+   "d": 473.49
   },
   {
    "q": "curved  /kɝːvd/",
@@ -241,9 +336,14 @@
     "(Con đường cong.)"
    ],
    "m": "a curved road / line: con đường / đường cong. · Danh từ / động từ: curve. · Trái nghĩa: straight.",
-   "b": 325.7,
-   "ch": 329.58,
-   "d": 332.58
+   "anh": "anh/690.webp",
+   "bds": [
+    "The lot is on a curved road.",
+    "(Lô đất nằm trên một con đường cong.)"
+   ],
+   "b": 488.56,
+   "ch": 492.44,
+   "d": 495.44
   },
   {
    "q": "fashionable  /ˈfæʃ.ən.ə.bəl/",
@@ -253,9 +353,14 @@
     "(Cô ấy đang mặc một chiếc váy thời trang.)"
    ],
    "m": "a fashionable dress / area: váy thời trang / khu sành điệu. · be fashionable: đang thịnh hành. · Danh từ: fashion.",
-   "b": 340.93,
-   "ch": 344.97,
-   "d": 347.97
+   "anh": "anh/691.webp",
+   "bds": [
+    "Garden houses are fashionable now.",
+    "(Nhà vườn đang thịnh hành.)"
+   ],
+   "b": 510.98,
+   "ch": 515.02,
+   "d": 518.02
   },
   {
    "q": "dress  /dres/",
@@ -265,9 +370,14 @@
     "(Cô ấy đã mặc một chiếc váy đẹp.)"
    ],
    "m": "a dress: chiếc váy liền. · get dressed: mặc đồ. · dress up: ăn mặc đẹp.",
-   "b": 358.55,
-   "ch": 362.41,
-   "d": 365.41
+   "anh": "anh/692.webp",
+   "bds": [
+    "Dress simply when you visit the land.",
+    "(Mặc đơn giản khi đi xem đất.)"
+   ],
+   "b": 535.44,
+   "ch": 539.3,
+   "d": 542.3
   },
   {
    "q": "arise  /əˈraɪz/",
@@ -277,9 +387,14 @@
     "(Một vấn đề có thể phát sinh.)"
    ],
    "m": "a problem / question arises: vấn đề / câu hỏi nảy sinh. · arise from + N: phát sinh từ. · Quá khứ: arose, arisen.",
-   "b": 375.46,
-   "ch": 379.73,
-   "d": 382.73
+   "anh": "anh/693.webp",
+   "bds": [
+    "Problems can arise if the papers are not clear.",
+    "(Rắc rối có thể nảy sinh nếu giấy tờ không rõ ràng.)"
+   ],
+   "b": 559.99,
+   "ch": 564.26,
+   "d": 567.26
   },
   {
    "q": "whenever  /wenˈev.ɚ/",
@@ -289,9 +404,14 @@
     "(Gọi cho tôi bất cứ khi nào bạn cần giúp đỡ.)"
    ],
    "m": "whenever + mệnh đề: bất cứ khi nào. · whenever you like: lúc nào cũng được. · Gần nghĩa: any time.",
-   "b": 391.87,
-   "ch": 396.02,
-   "d": 399.02
+   "anh": "anh/694.webp",
+   "bds": [
+    "Call me whenever you are free to see the land.",
+    "(Gọi tôi bất cứ khi nào anh rảnh đi xem đất.)"
+   ],
+   "b": 586.99,
+   "ch": 591.14,
+   "d": 594.14
   },
   {
    "q": "latest  /ˈleɪ.t̬ɪst/",
@@ -301,9 +421,14 @@
     "(Bạn đã xem tin tức mới nhất chưa?)"
    ],
    "m": "the latest news / model: tin / mẫu mới nhất. · at the latest: muộn nhất là. · So sánh nhất của late.",
-   "b": 409.31,
-   "ch": 413.49,
-   "d": 416.49
+   "anh": "anh/695.webp",
+   "bds": [
+    "Here is the latest price list.",
+    "(Đây là bảng giá mới nhất.)"
+   ],
+   "b": 613.85,
+   "ch": 618.03,
+   "d": 621.03
   },
   {
    "q": "unable  /ʌnˈeɪ.bəl/",
@@ -313,9 +438,14 @@
     "(Tôi không thể tham dự.)"
    ],
    "m": "be unable to + V: không thể làm gì. · Trang trọng hơn \"can't\". · Trái nghĩa: able.",
-   "b": 425.77,
-   "ch": 429.74,
-   "d": 432.74
+   "anh": "anh/696.webp",
+   "bds": [
+    "The owner is unable to lower the price.",
+    "(Chủ đất không thể hạ giá.)"
+   ],
+   "b": 636.68,
+   "ch": 640.65,
+   "d": 643.65
   },
   {
    "q": "uncomfortable  /ʌnˈkʌm.fɚ.t̬ə.bəl/",
@@ -325,9 +455,14 @@
     "(Cái ghế này không thoải mái.)"
    ],
    "m": "feel uncomfortable: cảm thấy không thoải mái. · an uncomfortable chair: ghế ngồi khó chịu. · Trái nghĩa: comfortable.",
-   "b": 440.88,
-   "ch": 445.24,
-   "d": 448.24
+   "anh": "anh/697.webp",
+   "bds": [
+    "A small road makes buyers uncomfortable.",
+    "(Đường nhỏ làm người mua không thoải mái.)"
+   ],
+   "b": 659.07,
+   "ch": 663.43,
+   "d": 666.43
   },
   {
    "q": "gas  /ɡæs/",
@@ -337,9 +472,14 @@
     "(Tôi cần mua xăng cho xe.)"
    ],
    "m": "gas station: cây xăng (Mỹ). · gas stove: bếp ga. · run out of gas: hết xăng.",
-   "b": 457.75,
-   "ch": 461.77,
-   "d": 464.77
+   "anh": "anh/698.webp",
+   "bds": [
+    "There is a gas station near the land.",
+    "(Gần lô đất có một trạm xăng.)"
+   ],
+   "b": 684.58,
+   "ch": 688.6,
+   "d": 691.6
   },
   {
    "q": "leisure  /ˈliː.ʒɚ/",
@@ -349,9 +489,14 @@
     "(Tôi thích đọc sách vào thời gian rảnh rỗi.)"
    ],
    "m": "leisure time: thời gian rảnh. · at your leisure: lúc nào rảnh. · leisure activities: hoạt động giải trí.",
-   "b": 473.98,
-   "ch": 478.09,
-   "d": 481.09
+   "anh": "anh/699.webp",
+   "bds": [
+    "This land is good for a leisure farm.",
+    "(Đất này hợp làm trang trại nghỉ dưỡng.)"
+   ],
+   "b": 708.29,
+   "ch": 712.4,
+   "d": 715.4
   },
   {
    "q": "explode  /ɪkˈsploʊd/",
@@ -361,9 +506,14 @@
     "(Quả bom có thể nổ.)"
    ],
    "m": "a bomb explodes: bom nổ. · prices explode: giá bùng nổ. · Danh từ: explosion.",
-   "b": 492.93,
-   "ch": 496.84,
-   "d": 499.84
+   "anh": "anh/700.webp",
+   "bds": [
+    "Land prices exploded after the news.",
+    "(Giá đất bùng nổ sau tin đó.)"
+   ],
+   "b": 735.45,
+   "ch": 739.36,
+   "d": 742.36
   },
   {
    "q": "agent  /ˈeɪ.dʒənt/",
@@ -373,9 +523,14 @@
     "(Tôi đã nói chuyện với một đại lý du lịch.)"
    ],
    "m": "travel agent: đại lý du lịch. · real estate agent: môi giới bất động sản. · through an agent: qua người môi giới.",
-   "b": 508.44,
-   "ch": 512.17,
-   "d": 515.17
+   "anh": "anh/701.webp",
+   "bds": [
+    "I am a real estate agent in Soc Son.",
+    "(Tôi là người môi giới bất động sản ở Sóc Sơn.)"
+   ],
+   "b": 758.65,
+   "ch": 762.38,
+   "d": 765.38
   },
   {
    "q": "qualified  /ˈkwɑː.lə.faɪd/",
@@ -385,9 +540,14 @@
     "(Cô ấy là một giáo viên có trình độ.)"
    ],
    "m": "a qualified teacher: giáo viên có chuyên môn. · be qualified for + N / to + V: đủ điều kiện. · Danh từ: qualification.",
-   "b": 526.42,
-   "ch": 530.56,
-   "d": 533.56
+   "anh": "anh/702.webp",
+   "bds": [
+    "Work with a qualified agent.",
+    "(Hãy làm việc với người môi giới có trình độ.)"
+   ],
+   "b": 785.29,
+   "ch": 789.43,
+   "d": 792.43
   },
   {
    "q": "grain  /ɡreɪn/",
@@ -397,9 +557,14 @@
     "(Gạo là một loại ngũ cốc chủ yếu.)"
    ],
    "m": "a grain of rice / sand: hạt gạo / hạt cát. · whole grain: ngũ cốc nguyên hạt. · grain field: ruộng lúa.",
-   "b": 543.42,
-   "ch": 547.14,
-   "d": 550.14
+   "anh": "anh/703.webp",
+   "bds": [
+    "There is a grain of truth in that news.",
+    "(Tin đó có phần đúng.)"
+   ],
+   "b": 809.7,
+   "ch": 813.42,
+   "d": 816.42
   },
   {
    "q": "coloured  /ˈkʌl.ɚd/",
@@ -409,9 +574,14 @@
     "(Họ bán giấy màu.)"
    ],
    "m": "coloured paper / pens: giấy / bút màu. · brightly coloured: màu sặc sỡ. · Danh từ: colour (Anh) / color (Mỹ).",
-   "b": 559.31,
-   "ch": 563.02,
-   "d": 566.02
+   "anh": "anh/704.webp",
+   "bds": [
+    "The coloured map shows the planning zones.",
+    "(Bản đồ màu cho thấy các vùng quy hoạch.)"
+   ],
+   "b": 832.44,
+   "ch": 836.15,
+   "d": 839.15
   },
   {
    "q": "duty  /ˈduː.t̬i/",
@@ -421,9 +591,14 @@
     "(Đó là nhiệm vụ của tôi phải giúp đỡ.)"
    ],
    "m": "It's my duty to + V: bổn phận của tôi là. · on duty / off duty: đang / hết ca trực. · duty-free: miễn thuế.",
-   "b": 574.15,
-   "ch": 577.8,
-   "d": 580.8
+   "anh": "anh/705.webp",
+   "bds": [
+    "The buyer pays the transfer duty.",
+    "(Người mua nộp thuế sang tên.)"
+   ],
+   "b": 856.34,
+   "ch": 859.99,
+   "d": 862.99
   },
   {
    "q": "headache  /ˈhed.eɪk/",
@@ -433,9 +608,14 @@
     "(Tôi bị đau đầu kinh khủng.)"
    ],
    "m": "have a headache: bị đau đầu. · a terrible headache: đau đầu kinh khủng. · Nghĩa bóng: việc rắc rối.",
-   "b": 591.16,
-   "ch": 594.95,
-   "d": 597.95
+   "anh": "anh/706.webp",
+   "bds": [
+    "Bad papers are a big headache.",
+    "(Giấy tờ không chuẩn là chuyện đau đầu.)"
+   ],
+   "b": 880.46,
+   "ch": 884.25,
+   "d": 887.25
   },
   {
    "q": "host  /hoʊst/",
@@ -445,9 +625,14 @@
     "(Ai sẽ chủ trì bữa tiệc?)"
    ],
    "m": "host a party / an event: tổ chức tiệc / sự kiện. · the host: chủ nhà; guest: khách. · TV host: người dẫn chương trình.",
-   "b": 607.92,
-   "ch": 611.7,
-   "d": 614.7
+   "anh": "anh/707.webp",
+   "bds": [
+    "We will host an open day at the project.",
+    "(Chúng tôi sẽ tổ chức ngày mở cửa tại dự án.)"
+   ],
+   "b": 905.33,
+   "ch": 909.11,
+   "d": 912.11
   },
   {
    "q": "exchange  /ɪksˈtʃeɪndʒ/",
@@ -457,9 +642,14 @@
     "(Đã có một sự trao đổi quà.)"
    ],
    "m": "exchange + N + for + N: đổi cái này lấy cái kia. · exchange ideas / gifts: trao đổi ý kiến / quà. · exchange rate: tỷ giá.",
-   "b": 626.33,
-   "ch": 630.61,
-   "d": 633.61
+   "anh": "anh/708.webp",
+   "bds": [
+    "Let's exchange phone numbers.",
+    "(Mình trao đổi số điện thoại nhé.)"
+   ],
+   "b": 932.73,
+   "ch": 937.01,
+   "d": 940.01
   },
   {
    "q": "tomorrow  /təˈmɑːr.oʊ/",
@@ -469,9 +659,14 @@
     "(Hẹn gặp lại bạn vào ngày mai.)"
    ],
    "m": "tomorrow morning / afternoon: sáng / chiều mai. · See you tomorrow: Mai gặp lại. · the day after tomorrow: ngày kia.",
-   "b": 644.56,
-   "ch": 648.57,
-   "d": 651.57
+   "anh": "anh/709.webp",
+   "bds": [
+    "Let's see the land tomorrow morning.",
+    "(Sáng mai mình đi xem đất nhé.)"
+   ],
+   "b": 957.58,
+   "ch": 961.59,
+   "d": 964.59
   },
   {
    "q": "world  /wɝːld/",
@@ -481,9 +676,13 @@
     "(Thế giới là một nơi rộng lớn.)"
    ],
    "m": "in the world: trên thế giới. · all over the world: khắp thế giới. · the real estate world: giới bất động sản.",
-   "b": 660.14,
-   "ch": 663.69,
-   "d": 666.69
+   "bds": [
+    "People from all over the world come to the city.",
+    "(Người từ khắp thế giới đến thành phố này.)"
+   ],
+   "b": 980.38,
+   "ch": 983.93,
+   "d": 986.93
   },
   {
    "q": "travel  /ˈtræv.əl/",
@@ -493,9 +692,14 @@
     "(Tôi thích đi du lịch.)"
    ],
    "m": "travel to + nơi: đi tới. · travel by car / plane: đi bằng ô tô / máy bay. · love travelling: thích đi du lịch.",
-   "b": 675.31,
-   "ch": 679.17,
-   "d": 682.17
+   "anh": "anh/711.webp",
+   "bds": [
+    "You can travel to the city in thirty minutes.",
+    "(Anh đi vào thành phố mất ba mươi phút.)"
+   ],
+   "b": 1004.2,
+   "ch": 1008.06,
+   "d": 1011.06
   },
   {
    "q": "tall  /tɑːl/",
@@ -505,9 +709,14 @@
     "(Anh ấy rất cao.)"
    ],
    "m": "tall: cao (người, cây, toà nhà). · high: cao (núi, giá, tường). · How tall are you?: Bạn cao bao nhiêu?",
-   "b": 691.58,
-   "ch": 695.18,
-   "d": 698.18
+   "anh": "anh/712.webp",
+   "bds": [
+    "There is a tall building next to the lot.",
+    "(Cạnh lô đất có một tòa nhà cao.)"
+   ],
+   "b": 1029.11,
+   "ch": 1032.71,
+   "d": 1035.71
   },
   {
    "q": "well  /wel/",
@@ -517,9 +726,14 @@
     "(Cô ấy hát hay.)"
    ],
    "m": "Trạng từ của good: sing well (KHÔNG nói \"sing good\"). · I'm well: Tôi khoẻ. · as well: cũng.",
-   "b": 704.89,
-   "ch": 708.43,
-   "d": 711.43
+   "anh": "anh/713.webp",
+   "bds": [
+    "The land is well located.",
+    "(Lô đất có vị trí tốt.)"
+   ],
+   "b": 1050.37,
+   "ch": 1053.91,
+   "d": 1056.91
   },
   {
    "q": "cold  /koʊld/",
@@ -529,9 +743,14 @@
     "(Bên ngoài trời lạnh.)"
    ],
    "m": "It's cold: Trời lạnh. · have / catch a cold: bị cảm. · cold water: nước lạnh.",
-   "b": 719.64,
-   "ch": 723.4,
-   "d": 726.4
+   "anh": "anh/714.webp",
+   "bds": [
+    "It's cold, but the client still came.",
+    "(Trời lạnh nhưng khách vẫn đến.)"
+   ],
+   "b": 1071.82,
+   "ch": 1075.58,
+   "d": 1078.58
   },
   {
    "q": "quickly  /ˈkwɪk.li/",
@@ -541,9 +760,14 @@
     "(Xin hãy làm việc đó nhanh chóng.)"
    ],
    "m": "Đứng sau động từ: do it quickly. · Tính từ: quick. · Gần nghĩa: fast.",
-   "b": 735.66,
-   "ch": 739.39,
-   "d": 742.39
+   "anh": "anh/715.webp",
+   "bds": [
+    "Good lots sell quickly.",
+    "(Lô đẹp bán rất nhanh.)"
+   ],
+   "b": 1095.66,
+   "ch": 1099.39,
+   "d": 1102.39
   },
   {
    "q": "large  /lɑːrdʒ/",
@@ -553,9 +777,14 @@
     "(Đây là một căn phòng lớn.)"
    ],
    "m": "a large room / family: phòng rộng / gia đình đông. · large amount of + N: lượng lớn. · at large: nói chung.",
-   "b": 750.55,
-   "ch": 754.59,
-   "d": 757.59
+   "anh": "anh/716.webp",
+   "bds": [
+    "This is a large lot with a big yard.",
+    "(Đây là lô rộng có sân lớn.)"
+   ],
+   "b": 1117.23,
+   "ch": 1121.27,
+   "d": 1124.27
   },
   {
    "q": "management  /ˈmæn.ɪdʒ.mənt/",
@@ -565,9 +794,14 @@
     "(Ban quản lý đã thực hiện một vài thay đổi.)"
    ],
    "m": "the management: ban quản lý. · property management: quản lý bất động sản. · Động từ: manage. Người: manager.",
-   "b": 765.47,
-   "ch": 769.46,
-   "d": 772.46
+   "anh": "anh/717.webp",
+   "bds": [
+    "The management team runs the project well.",
+    "(Ban quản lý điều hành dự án tốt.)"
+   ],
+   "b": 1139.58,
+   "ch": 1143.57,
+   "d": 1146.57
   },
   {
    "q": "colleague  /ˈkɑː.liːɡ/",
@@ -577,9 +811,14 @@
     "(Cô ấy là một đồng nghiệp tuyệt vời.)"
    ],
    "m": "a colleague of mine: một đồng nghiệp của tôi. · work with colleagues: làm cùng đồng nghiệp. · Nhấn âm đầu: CO-li(g).",
-   "b": 783.16,
-   "ch": 787.15,
-   "d": 790.15
+   "anh": "anh/718.webp",
+   "bds": [
+    "My colleague will show you the land today.",
+    "(Đồng nghiệp của tôi sẽ dẫn anh đi xem đất hôm nay.)"
+   ],
+   "b": 1165.5,
+   "ch": 1169.49,
+   "d": 1172.49
   },
   {
    "q": "volunteer  /ˌvɑː.lənˈtɪr/",
@@ -589,9 +828,14 @@
     "(Tôi muốn làm tình nguyện.)"
    ],
    "m": "volunteer to + V: tình nguyện làm gì. · a volunteer: tình nguyện viên. · volunteer work: công việc tình nguyện.",
-   "b": 798.83,
-   "ch": 803.06,
-   "d": 806.06
+   "anh": "anh/719.webp",
+   "bds": [
+    "I volunteered to drive the client to the land.",
+    "(Tôi tình nguyện chở khách đi xem đất.)"
+   ],
+   "b": 1190.34,
+   "ch": 1194.57,
+   "d": 1197.57
   },
   {
    "q": "chain  /tʃeɪn/",
@@ -601,9 +845,14 @@
     "(Con chó bị xích bằng một sợi dây xích.)"
    ],
    "m": "a chain of + N: một chuỗi (a chain of stores). · a gold chain: dây chuyền vàng. · supply chain: chuỗi cung ứng.",
-   "b": 815.26,
-   "ch": 818.85,
-   "d": 821.85
+   "anh": "anh/720.webp",
+   "bds": [
+    "A big supermarket chain is opening nearby.",
+    "(Một chuỗi siêu thị lớn sắp mở gần đây.)"
+   ],
+   "b": 1215.37,
+   "ch": 1218.96,
+   "d": 1221.96
   }
  ]
 });

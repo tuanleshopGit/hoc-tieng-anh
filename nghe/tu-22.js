@@ -1,8 +1,8 @@
 (window.BAI=window.BAI||[]).push({
  "ma": "tu-22",
  "ten": "Từ mới buổi 22 (771–820)",
- "dai": 829.19,
- "ket": 822.58,
+ "dai": 1223.16,
+ "ket": 1216.55,
  "nhan_m": "Cách dùng",
  "cau": [
   {
@@ -13,6 +13,11 @@
     "(Đó là một ngôi nhà lớn.)"
    ],
    "m": "a big house / problem: nhà to / vấn đề lớn. · So sánh: bigger, the biggest. · Gần nghĩa: large.",
+   "anh": "anh/771.webp",
+   "bds": [
+    "This lot has a big front.",
+    "(Lô này có mặt tiền lớn.)"
+   ],
    "b": 13.84,
    "ch": 16.89,
    "d": 19.89
@@ -25,9 +30,14 @@
     "(Tôi muốn đầu tư vào cổ phiếu.)"
    ],
    "m": "invest in + N: đầu tư vào. · invest money / time: bỏ tiền / thời gian. · Danh từ: investment. Người: investor.",
-   "b": 27.31,
-   "ch": 31.13,
-   "d": 34.13
+   "anh": "anh/772.webp",
+   "bds": [
+    "Invest in land near new roads.",
+    "(Hãy đầu tư đất gần đường mới.)"
+   ],
+   "b": 34.17,
+   "ch": 37.99,
+   "d": 40.99
   },
   {
    "q": "company  /ˈkʌm.pə.ni/",
@@ -37,9 +47,14 @@
     "(Anh ấy làm việc cho một công ty lớn.)"
    ],
    "m": "work for a company: làm cho công ty. · a real estate company: công ty bất động sản. · keep sb company: ở bên bầu bạn.",
-   "b": 42.58,
-   "ch": 46.03,
-   "d": 49.03
+   "anh": "anh/773.webp",
+   "bds": [
+    "A big company is building a factory nearby.",
+    "(Một công ty lớn đang xây nhà máy gần đây.)"
+   ],
+   "b": 56.66,
+   "ch": 60.11,
+   "d": 63.11
   },
   {
    "q": "ship  /ʃɪp/",
@@ -49,9 +64,14 @@
     "(Đó là một con tàu lớn.)"
    ],
    "m": "a big ship: tàu lớn. · by ship: bằng tàu thuỷ. · ship goods (động từ): giao hàng, vận chuyển.",
-   "b": 58.97,
-   "ch": 62.39,
-   "d": 65.39
+   "anh": "anh/774.webp",
+   "bds": [
+    "We can ship the papers to your home.",
+    "(Chúng tôi có thể gửi giấy tờ đến tận nhà anh.)"
+   ],
+   "b": 82.07,
+   "ch": 85.49,
+   "d": 88.49
   },
   {
    "q": "city  /ˈsɪt̬.i/",
@@ -61,9 +81,14 @@
     "(Hà Nội là một thành phố lớn.)"
    ],
    "m": "in the city: trong thành phố. · city center: trung tâm thành phố. · Số nhiều: cities.",
-   "b": 74.14,
-   "ch": 77.52,
-   "d": 80.52
+   "anh": "anh/775.webp",
+   "bds": [
+    "The city is growing to the north.",
+    "(Thành phố đang phát triển về phía bắc.)"
+   ],
+   "b": 105.2,
+   "ch": 108.58,
+   "d": 111.58
   },
   {
    "q": "son  /sʌn/",
@@ -73,9 +98,14 @@
     "(Anh ấy có một cậu con trai nhỏ.)"
    ],
    "m": "my son: con trai tôi. · the eldest / youngest son: con trai cả / út. · Đọc giống \"sun\" (mặt trời).",
-   "b": 89.22,
-   "ch": 92.72,
-   "d": 95.72
+   "anh": "anh/776.webp",
+   "bds": [
+    "He is buying land for his son.",
+    "(Ông ấy mua đất cho con trai.)"
+   ],
+   "b": 127.64,
+   "ch": 131.14,
+   "d": 134.14
   },
   {
    "q": "bring  /brɪŋ/",
@@ -85,9 +115,14 @@
     "(Làm ơn mang cho tôi quyển sách đó.)"
    ],
    "m": "bring + người + vật: mang cho ai cái gì. · bring + N + to + nơi: mang đến. · Quá khứ: brought.",
-   "b": 104.05,
-   "ch": 107.31,
-   "d": 110.31
+   "anh": "anh/777.webp",
+   "bds": [
+    "Bring your ID card when you sign.",
+    "(Mang căn cước khi đi ký nhé.)"
+   ],
+   "b": 149.06,
+   "ch": 152.32,
+   "d": 155.32
   },
   {
    "q": "share  /ʃer/",
@@ -97,9 +132,14 @@
     "(Chúng ta hãy chia chiếc pizza này.)"
    ],
    "m": "share + N + with + người: chia sẻ với ai. · a share of + N: một phần. · shares (số nhiều): cổ phiếu.",
-   "b": 119.34,
-   "ch": 122.89,
-   "d": 125.89
+   "anh": "anh/778.webp",
+   "bds": [
+    "Three friends share one big lot.",
+    "(Ba người bạn chung nhau một lô lớn.)"
+   ],
+   "b": 170.93,
+   "ch": 174.48,
+   "d": 177.48
   },
   {
    "q": "rice  /raɪs/",
@@ -109,9 +149,14 @@
     "(Chúng tôi ăn cơm mỗi ngày.)"
    ],
    "m": "Danh từ không đếm được: some rice. · rice field: ruộng lúa. · fried rice: cơm rang.",
-   "b": 137.24,
-   "ch": 140.85,
-   "d": 143.85
+   "anh": "anh/779.webp",
+   "bds": [
+    "This land used to be a rice field.",
+    "(Mảnh đất này trước là ruộng lúa.)"
+   ],
+   "b": 196.25,
+   "ch": 199.86,
+   "d": 202.86
   },
   {
    "q": "furniture  /ˈfɝː.nɪ.tʃɚ/",
@@ -121,9 +166,14 @@
     "(Họ đã mua đồ đạc mới.)"
    ],
    "m": "Không đếm được: KHÔNG nói \"furnitures\". · a piece of furniture: một món đồ. · fully furnished: đủ nội thất.",
-   "b": 152.29,
-   "ch": 155.91,
-   "d": 158.91
+   "anh": "anh/780.webp",
+   "bds": [
+    "The house comes with all the furniture.",
+    "(Ngôi nhà bán kèm toàn bộ đồ đạc.)"
+   ],
+   "b": 219.03,
+   "ch": 222.65,
+   "d": 225.65
   },
   {
    "q": "approximately  /əˈprɑːk.sə.mət.li/",
@@ -133,9 +183,14 @@
     "(Nó có giá khoảng 10 đô la.)"
    ],
    "m": "approximately + số: khoảng. · Trang trọng hơn \"about\", \"around\". · Tính từ: approximate.",
-   "b": 166.82,
-   "ch": 171.03,
-   "d": 174.03
+   "anh": "anh/781.webp",
+   "bds": [
+    "The lot is approximately one hundred square meters.",
+    "(Lô đất khoảng một trăm mét vuông.)"
+   ],
+   "b": 240.73,
+   "ch": 244.94,
+   "d": 247.94
   },
   {
    "q": "brief  /briːf/",
@@ -145,9 +200,14 @@
     "(Hãy trả lời ngắn gọn thôi.)"
    ],
    "m": "keep it brief: nói ngắn gọn. · a brief meeting / visit: cuộc họp / chuyến thăm ngắn. · in brief: tóm lại.",
-   "b": 184.27,
-   "ch": 187.74,
-   "d": 190.74
+   "anh": "anh/782.webp",
+   "bds": [
+    "Here is a brief summary of the lot.",
+    "(Đây là thông tin ngắn gọn về lô đất.)"
+   ],
+   "b": 267.11,
+   "ch": 270.58,
+   "d": 273.58
   },
   {
    "q": "guest  /ɡest/",
@@ -157,9 +217,14 @@
     "(Chúng tôi có một vị khách đang ở lại với chúng tôi.)"
    ],
    "m": "a guest: khách đến nhà, khách mời. · guest room: phòng khách ngủ. · Be my guest: Cứ tự nhiên.",
-   "b": 199.88,
-   "ch": 203.47,
-   "d": 206.47
+   "anh": "anh/783.webp",
+   "bds": [
+    "We welcome every guest at the open day.",
+    "(Chúng tôi chào đón mọi vị khách ở ngày mở cửa.)"
+   ],
+   "b": 290.09,
+   "ch": 293.68,
+   "d": 296.68
   },
   {
    "q": "assignment  /əˈsaɪn.mənt/",
@@ -169,9 +234,14 @@
     "(Tôi có một bài tập về nhà.)"
    ],
    "m": "a homework assignment: bài tập về nhà. · on assignment: đang làm nhiệm vụ. · Động từ: assign (giao việc).",
-   "b": 216.94,
-   "ch": 220.79,
-   "d": 223.79
+   "anh": "anh/784.webp",
+   "bds": [
+    "My assignment today is to find lots near the airport.",
+    "(Nhiệm vụ của tôi hôm nay là tìm lô gần sân bay.)"
+   ],
+   "b": 315.86,
+   "ch": 319.71,
+   "d": 322.71
   },
   {
    "q": "donate  /ˈdoʊ.neɪt/",
@@ -181,9 +251,14 @@
     "(Tôi muốn quyên góp một ít tiền.)"
    ],
    "m": "donate + N + to + nơi: quyên góp cho. · donate blood: hiến máu. · Danh từ: donation.",
-   "b": 232.74,
-   "ch": 236.45,
-   "d": 239.45
+   "anh": "anh/785.webp",
+   "bds": [
+    "The owner donated land to build a school.",
+    "(Chủ đất hiến đất xây trường học.)"
+   ],
+   "b": 342.11,
+   "ch": 345.82,
+   "d": 348.82
   },
   {
    "q": "discount  /ˈdɪs.kaʊnt/",
@@ -193,9 +268,14 @@
     "(Họ đang giảm giá.)"
    ],
    "m": "give / offer a discount: giảm giá. · a 10% discount: giảm 10%. · at a discount: được giảm giá.",
-   "b": 248.73,
-   "ch": 252.72,
-   "d": 255.72
+   "anh": "anh/786.webp",
+   "bds": [
+    "The owner gives a discount for cash.",
+    "(Chủ đất giảm giá nếu trả tiền mặt.)"
+   ],
+   "b": 365.94,
+   "ch": 369.93,
+   "d": 372.93
   },
   {
    "q": "tongue  /tʌŋ/",
@@ -205,9 +285,14 @@
     "(Tôi đã cắn phải lưỡi.)"
    ],
    "m": "bite my tongue: cắn lưỡi; cố nhịn không nói. · mother tongue: tiếng mẹ đẻ. · Đọc là \"tăng\", chữ \"ue\" câm.",
-   "b": 264.91,
-   "ch": 268.26,
-   "d": 271.26
+   "anh": "anh/787.webp",
+   "bds": [
+    "Hold your tongue during the price talk.",
+    "(Khi trả giá thì giữ mồm giữ miệng.)"
+   ],
+   "b": 389.92,
+   "ch": 393.27,
+   "d": 396.27
   },
   {
    "q": "arrest  /əˈrest/",
@@ -217,9 +302,14 @@
     "(Cảnh sát đã bắt giữ anh ta.)"
    ],
    "m": "arrest + người + for + N: bắt ai vì tội gì. · under arrest: bị bắt giữ. · make an arrest: thực hiện vụ bắt.",
-   "b": 278.73,
-   "ch": 282.7,
-   "d": 285.7
+   "anh": "anh/788.webp",
+   "bds": [
+    "The police arrested a fake land seller.",
+    "(Công an bắt một kẻ bán đất giả.)"
+   ],
+   "b": 411.13,
+   "ch": 415.1,
+   "d": 418.1
   },
   {
    "q": "frozen  /ˈfroʊ.zən/",
@@ -229,9 +319,14 @@
     "(Cái hồ bị đóng băng.)"
    ],
    "m": "frozen food: thực phẩm đông lạnh. · a frozen lake: hồ đóng băng. · frozen account / market: tài khoản / thị trường bị đóng băng.",
-   "b": 295.51,
-   "ch": 299.25,
-   "d": 302.25
+   "anh": "anh/789.webp",
+   "bds": [
+    "The land is frozen because of a dispute.",
+    "(Mảnh đất bị phong tỏa vì tranh chấp.)"
+   ],
+   "b": 435.83,
+   "ch": 439.57,
+   "d": 442.57
   },
   {
    "q": "effort  /ˈef.ɚt/",
@@ -241,9 +336,14 @@
     "(Nó đòi hỏi rất nhiều nỗ lực.)"
    ],
    "m": "make an effort to + V: nỗ lực làm gì. · a lot of effort: nhiều công sức. · worth the effort: đáng công.",
-   "b": 311.13,
-   "ch": 315.04,
-   "d": 318.04
+   "anh": "anh/790.webp",
+   "bds": [
+    "It takes effort to find a good lot.",
+    "(Phải nỗ lực mới tìm được lô đẹp.)"
+   ],
+   "b": 459.72,
+   "ch": 463.63,
+   "d": 466.63
   },
   {
    "q": "breathing  /ˈbriː.ðɪŋ/",
@@ -253,9 +353,14 @@
     "(Hơi thở của anh ấy nông.)"
    ],
    "m": "deep breathing: thở sâu. · breathing space: khoảng thở, không gian thoáng. · Động từ: breathe. Danh từ: breath.",
-   "b": 327.34,
-   "ch": 331.26,
-   "d": 334.26
+   "anh": "anh/791.webp",
+   "bds": [
+    "Take a breathing break and think about the price.",
+    "(Hít thở một chút rồi nghĩ về giá.)"
+   ],
+   "b": 483.25,
+   "ch": 487.17,
+   "d": 490.17
   },
   {
    "q": "label  /ˈleɪ.bəl/",
@@ -265,9 +370,14 @@
     "(Hãy đọc kỹ nhãn mác.)"
    ],
    "m": "read the label: đọc nhãn. · label + N: dán nhãn cho. · price label: nhãn giá.",
-   "b": 343.09,
-   "ch": 346.87,
-   "d": 349.87
+   "anh": "anh/792.webp",
+   "bds": [
+    "Each lot has a label with its number.",
+    "(Mỗi lô có nhãn ghi số.)"
+   ],
+   "b": 507.66,
+   "ch": 511.44,
+   "d": 514.44
   },
   {
    "q": "global  /ˈɡloʊ.bəl/",
@@ -277,9 +387,14 @@
     "(Tiếng Anh là một ngôn ngữ toàn cầu.)"
    ],
    "m": "a global language / company: ngôn ngữ / công ty toàn cầu. · global warming: nóng lên toàn cầu. · Danh từ: globe.",
-   "b": 358.98,
-   "ch": 362.79,
-   "d": 365.79
+   "anh": "anh/793.webp",
+   "bds": [
+    "Global investors are looking at Vietnam.",
+    "(Nhà đầu tư toàn cầu đang để mắt đến Việt Nam.)"
+   ],
+   "b": 531.28,
+   "ch": 535.09,
+   "d": 538.09
   },
   {
    "q": "grateful  /ˈɡreɪt.fəl/",
@@ -289,9 +404,14 @@
     "(Tôi rất biết ơn sự giúp đỡ của bạn.)"
    ],
    "m": "be grateful for + N: biết ơn vì. · be grateful to + người: biết ơn ai. · Gần nghĩa: thankful.",
-   "b": 375.35,
-   "ch": 379.39,
-   "d": 382.39
+   "anh": "anh/794.webp",
+   "bds": [
+    "I am grateful for every client.",
+    "(Tôi biết ơn mỗi khách hàng.)"
+   ],
+   "b": 556.91,
+   "ch": 560.95,
+   "d": 563.95
   },
   {
    "q": "entrance  /ˈen.trəns/",
@@ -301,9 +421,14 @@
     "(Lối vào ở bên trái.)"
    ],
    "m": "the main entrance: cổng chính. · at the entrance: ở lối vào. · Trái nghĩa: exit.",
-   "b": 391.58,
-   "ch": 395.67,
-   "d": 398.67
+   "anh": "anh/795.webp",
+   "bds": [
+    "The main entrance faces the big road.",
+    "(Cổng chính nhìn ra đường lớn.)"
+   ],
+   "b": 580.17,
+   "ch": 584.26,
+   "d": 587.26
   },
   {
    "q": "ceiling  /ˈsiː.lɪŋ/",
@@ -313,9 +438,14 @@
     "(Hãy nhìn lên trần nhà.)"
    ],
    "m": "a high ceiling: trần cao. · on the ceiling: trên trần. · price ceiling: giá trần.",
-   "b": 408.28,
-   "ch": 412.39,
-   "d": 415.39
+   "anh": "anh/796.webp",
+   "bds": [
+    "The house has high ceilings.",
+    "(Ngôi nhà có trần cao.)"
+   ],
+   "b": 603.84,
+   "ch": 607.95,
+   "d": 610.95
   },
   {
    "q": "anxious  /ˈæŋk.ʃəs/",
@@ -325,9 +455,14 @@
     "(Tôi cảm thấy lo lắng về kỳ thi.)"
    ],
    "m": "anxious about + N: lo lắng về. · feel anxious: cảm thấy lo. · Danh từ: anxiety.",
-   "b": 423.22,
-   "ch": 427.41,
-   "d": 430.41
+   "anh": "anh/797.webp",
+   "bds": [
+    "The buyer is anxious about the papers.",
+    "(Người mua lo lắng về giấy tờ.)"
+   ],
+   "b": 625.24,
+   "ch": 629.43,
+   "d": 632.43
   },
   {
    "q": "combine  /kəmˈbaɪn/",
@@ -337,9 +472,14 @@
     "(Trộn bột và trứng lại với nhau.)"
    ],
    "m": "combine A and / with B: kết hợp A với B. · combined: gộp lại. · Danh từ: combination.",
-   "b": 440.33,
-   "ch": 444.46,
-   "d": 447.46
+   "anh": "anh/798.webp",
+   "bds": [
+    "Combine a house and a garden on one lot.",
+    "(Kết hợp nhà và vườn trên một lô đất.)"
+   ],
+   "b": 650.2,
+   "ch": 654.33,
+   "d": 657.33
   },
   {
    "q": "pray  /preɪ/",
@@ -349,9 +489,14 @@
     "(Họ đã cầu nguyện cho hoà bình.)"
    ],
    "m": "pray for + N: cầu cho. · pray to + thần: khấn ai. · Danh từ: prayer.",
-   "b": 457.3,
-   "ch": 461.17,
-   "d": 464.17
+   "anh": "anh/799.webp",
+   "bds": [
+    "We prayed for a good sale.",
+    "(Chúng tôi cầu mong bán được.)"
+   ],
+   "b": 675.55,
+   "ch": 679.42,
+   "d": 682.42
   },
   {
    "q": "bunch  /bʌntʃ/",
@@ -361,9 +506,14 @@
     "(Tôi đã mua một bó hoa.)"
    ],
    "m": "a bunch of flowers / keys: bó hoa / chùm chìa khoá. · a bunch of + N (thân mật): nhiều. · a bunch of grapes: chùm nho.",
-   "b": 473.87,
-   "ch": 477.44,
-   "d": 480.44
+   "anh": "anh/800.webp",
+   "bds": [
+    "We have a bunch of new lots this week.",
+    "(Tuần này chúng tôi có một loạt lô mới.)"
+   ],
+   "b": 698.28,
+   "ch": 701.85,
+   "d": 704.85
   },
   {
    "q": "punishment  /ˈpʌn.ɪʃ.mənt/",
@@ -373,9 +523,14 @@
     "(Anh ấy đã nhận một hình phạt nghiêm khắc.)"
    ],
    "m": "a severe punishment: hình phạt nặng. · punishment for + N: hình phạt vì. · Động từ: punish.",
-   "b": 489.86,
-   "ch": 494.01,
-   "d": 497.01
+   "anh": "anh/801.webp",
+   "bds": [
+    "Building without a permit can bring punishment.",
+    "(Xây không phép có thể bị phạt.)"
+   ],
+   "b": 721.87,
+   "ch": 726.02,
+   "d": 729.02
   },
   {
    "q": "wrong  /rɑːŋ/",
@@ -385,9 +540,14 @@
     "(Đó là câu trả lời sai.)"
    ],
    "m": "the wrong answer / number: câu trả lời / số sai. · What's wrong?: Có chuyện gì vậy? · go wrong: hỏng, trục trặc. Chữ \"w\" câm.",
-   "b": 507.81,
-   "ch": 511.54,
-   "d": 514.54
+   "anh": "anh/802.webp",
+   "bds": [
+    "Buying the wrong lot is costly.",
+    "(Mua nhầm lô rất tốn kém.)"
+   ],
+   "b": 748.07,
+   "ch": 751.8,
+   "d": 754.8
   },
   {
    "q": "value  /ˈvæl.juː/",
@@ -397,9 +557,14 @@
     "(Giá trị của bức tranh này là bao nhiêu?)"
    ],
    "m": "the value of + N: giá trị của. · good value: đáng tiền. · land value: giá trị đất.",
-   "b": 522.63,
-   "ch": 526.65,
-   "d": 529.65
+   "anh": "anh/803.webp",
+   "bds": [
+    "The value of the land doubled in five years.",
+    "(Giá trị mảnh đất tăng gấp đôi sau năm năm.)"
+   ],
+   "b": 770.08,
+   "ch": 774.1,
+   "d": 777.1
   },
   {
    "q": "addition  /əˈdɪʃ.ən/",
@@ -409,9 +574,14 @@
     "(Chúng ta cần thực hiện phép cộng.)"
    ],
    "m": "do addition: làm phép cộng. · in addition (to + N): ngoài ra, thêm vào. · a new addition: phần mới thêm vào.",
-   "b": 539.01,
-   "ch": 542.89,
-   "d": 545.89
+   "anh": "anh/804.webp",
+   "bds": [
+    "In addition, the lot has a red book.",
+    "(Thêm nữa, lô đất đã có sổ đỏ.)"
+   ],
+   "b": 795.28,
+   "ch": 799.16,
+   "d": 802.16
   },
   {
    "q": "curve  /kɝːv/",
@@ -421,9 +591,14 @@
     "(Con đường có một khúc cua gấp.)"
    ],
    "m": "a sharp curve: khúc cua gấp. · on the curve: ở khúc cua. · Tính từ: curved.",
-   "b": 555.99,
-   "ch": 559.62,
-   "d": 562.62
+   "anh": "anh/805.webp",
+   "bds": [
+    "There is a curve in the road near the lot.",
+    "(Gần lô đất có một khúc cua.)"
+   ],
+   "b": 820.4,
+   "ch": 824.03,
+   "d": 827.03
   },
   {
    "q": "injure  /ˈɪn.dʒɚ/",
@@ -433,9 +608,14 @@
     "(Anh ấy bị thương ở chân.)"
    ],
    "m": "injure + bộ phận: bị thương ở. · be injured: bị thương. · Danh từ: injury.",
-   "b": 571.82,
-   "ch": 575.6,
-   "d": 578.6
+   "anh": "anh/806.webp",
+   "bds": [
+    "Be careful not to injure yourself at the site.",
+    "(Cẩn thận kẻo bị thương ở công trường.)"
+   ],
+   "b": 843.7,
+   "ch": 847.48,
+   "d": 850.48
   },
   {
    "q": "function  /ˈfʌŋk.ʃən/",
@@ -445,9 +625,14 @@
     "(Chức năng của nút này là gì?)"
    ],
    "m": "the function of + N: chức năng của. · function well: hoạt động tốt. · Tính từ: functional.",
-   "b": 586.58,
-   "ch": 590.45,
-   "d": 593.45
+   "anh": "anh/807.webp",
+   "bds": [
+    "The main function of this land is housing.",
+    "(Chức năng chính của đất này là để ở.)"
+   ],
+   "b": 867.45,
+   "ch": 871.32,
+   "d": 874.32
   },
   {
    "q": "distribute  /dɪˈstrɪb.juːt/",
@@ -457,9 +642,14 @@
     "(Họ sẽ phân phát tờ rơi.)"
    ],
    "m": "distribute + N + to + người: phát cho ai. · distribute leaflets: phát tờ rơi. · Danh từ: distribution.",
-   "b": 602.97,
-   "ch": 607.11,
-   "d": 610.11
+   "anh": "anh/808.webp",
+   "bds": [
+    "We distribute flyers in the village.",
+    "(Chúng tôi phát tờ rơi trong làng.)"
+   ],
+   "b": 892.85,
+   "ch": 896.99,
+   "d": 899.99
   },
   {
    "q": "frog  /frɑːɡ/",
@@ -469,9 +659,14 @@
     "(Tôi đã nhìn thấy một con ếch trong vườn.)"
    ],
    "m": "a frog: con ếch. · frog legs: đùi ếch. · Âm thanh: croak (kêu ộp ộp).",
-   "b": 620.12,
-   "ch": 623.84,
-   "d": 626.84
+   "anh": "anh/809.webp",
+   "bds": [
+    "You can hear frogs at night near the field.",
+    "(Đêm đến nghe tiếng ếch gần cánh đồng.)"
+   ],
+   "b": 917.53,
+   "ch": 921.25,
+   "d": 924.25
   },
   {
    "q": "powerful  /ˈpaʊ.ɚ.fəl/",
@@ -481,9 +676,14 @@
     "(Anh ấy là một nhà lãnh đạo mạnh mẽ.)"
    ],
    "m": "a powerful leader / engine: lãnh đạo quyền lực / máy mạnh. · powerful + N: có sức ảnh hưởng. · Danh từ: power.",
-   "b": 635.86,
-   "ch": 639.79,
-   "d": 642.79
+   "anh": "anh/810.webp",
+   "bds": [
+    "A good location is a powerful selling point.",
+    "(Vị trí đẹp là điểm bán hàng mạnh.)"
+   ],
+   "b": 941.56,
+   "ch": 945.49,
+   "d": 948.49
   },
   {
    "q": "historical  /hɪˈstɔːr.ɪ.kəl/",
@@ -493,9 +693,14 @@
     "(Đây là một di tích lịch sử.)"
    ],
    "m": "a historical site: di tích lịch sử. · historical events: sự kiện lịch sử. · So với historic: historic = có ý nghĩa quan trọng.",
-   "b": 652.36,
-   "ch": 656.56,
-   "d": 659.56
+   "anh": "anh/811.webp",
+   "bds": [
+    "The village has historical value.",
+    "(Ngôi làng có giá trị lịch sử.)"
+   ],
+   "b": 966.86,
+   "ch": 971.06,
+   "d": 974.06
   },
   {
    "q": "keyboard  /ˈkiː.bɔːrd/",
@@ -505,9 +710,14 @@
     "(Tôi cần một bàn phím mới cho máy tính của mình.)"
    ],
    "m": "a computer keyboard: bàn phím máy tính. · type on the keyboard: gõ phím. · keyboard (nhạc cụ): đàn phím.",
-   "b": 668.48,
-   "ch": 672.47,
-   "d": 675.47
+   "anh": "anh/812.webp",
+   "bds": [
+    "I type every price into my laptop keyboard.",
+    "(Tôi gõ từng mức giá bằng bàn phím máy tính.)"
+   ],
+   "b": 990.07,
+   "ch": 994.06,
+   "d": 997.06
   },
   {
    "q": "half  /hæf/",
@@ -517,9 +727,14 @@
     "(Tôi đã ăn một nửa chiếc pizza.)"
    ],
    "m": "half of + N: một nửa của. · half an hour: nửa tiếng. · Chữ \"l\" câm. Số nhiều: halves.",
-   "b": 686.11,
-   "ch": 689.9,
-   "d": 692.9
+   "anh": "anh/813.webp",
+   "bds": [
+    "Pay half now and half when you get the red book.",
+    "(Trả một nửa bây giờ, một nửa khi nhận sổ đỏ.)"
+   ],
+   "b": 1016.79,
+   "ch": 1020.58,
+   "d": 1023.58
   },
   {
    "q": "apparent  /əˈper.ənt/",
@@ -529,9 +744,14 @@
     "(Rõ ràng là anh ấy đang nói dối.)"
    ],
    "m": "It is apparent that + mệnh đề: rõ ràng là. · become apparent: trở nên rõ ràng. · Trạng từ: apparently (hình như, có vẻ).",
-   "b": 703.23,
-   "ch": 707.29,
-   "d": 710.29
+   "anh": "anh/814.webp",
+   "bds": [
+    "It is apparent that prices will go up.",
+    "(Rõ ràng là giá sẽ tăng.)"
+   ],
+   "b": 1042.94,
+   "ch": 1047.0,
+   "d": 1050.0
   },
   {
    "q": "discipline  /ˈdɪs.ə.plɪn/",
@@ -541,9 +761,14 @@
     "(Trường có kỷ luật nghiêm khắc.)"
    ],
    "m": "strict discipline: kỷ luật nghiêm. · self-discipline: tính tự giác. · Động từ: discipline (kỷ luật ai).",
-   "b": 721.07,
-   "ch": 725.19,
-   "d": 728.19
+   "anh": "anh/815.webp",
+   "bds": [
+    "Saving money takes discipline.",
+    "(Tiết kiệm tiền cần có kỷ luật.)"
+   ],
+   "b": 1068.32,
+   "ch": 1072.44,
+   "d": 1075.44
   },
   {
    "q": "tend  /tend/",
@@ -553,9 +778,14 @@
     "(Mọi người có xu hướng tin vào những gì họ đọc.)"
    ],
    "m": "tend to + V: có xu hướng làm gì. · tend + N: chăm sóc (vườn, người bệnh). · Danh từ: tendency.",
-   "b": 737.38,
-   "ch": 741.23,
-   "d": 744.23
+   "anh": "anh/816.webp",
+   "bds": [
+    "Land prices tend to rise near new roads.",
+    "(Giá đất có xu hướng tăng gần đường mới.)"
+   ],
+   "b": 1091.98,
+   "ch": 1095.83,
+   "d": 1098.83
   },
   {
    "q": "favour  /ˈfeɪ.vɚ/",
@@ -565,9 +795,14 @@
     "(Bạn có thể giúp tôi một việc được không?)"
    ],
    "m": "do sb a favour: giúp ai một việc. · ask a favour: nhờ một việc. · in favour of + N: ủng hộ.",
-   "b": 755.04,
-   "ch": 758.8,
-   "d": 761.8
+   "anh": "anh/817.webp",
+   "bds": [
+    "Can you do me a favour and send the map?",
+    "(Anh giúp tôi gửi bản đồ nhé?)"
+   ],
+   "b": 1117.75,
+   "ch": 1121.51,
+   "d": 1124.51
   },
   {
    "q": "least  /liːst/",
@@ -577,9 +812,14 @@
     "(Đây là điều ít nhất tôi có thể làm.)"
    ],
    "m": "at least: ít nhất. · the least + tính từ: kém ... nhất. · Trái nghĩa: most.",
-   "b": 771.49,
-   "ch": 775.49,
-   "d": 778.49
+   "anh": "anh/818.webp",
+   "bds": [
+    "You need at least five hundred million to start.",
+    "(Anh cần ít nhất năm trăm triệu để bắt đầu.)"
+   ],
+   "b": 1141.72,
+   "ch": 1145.72,
+   "d": 1148.72
   },
   {
    "q": "central  /ˈsen.trəl/",
@@ -589,9 +829,14 @@
     "(Ga trung tâm rất đông.)"
    ],
    "m": "central station / area: ga / khu trung tâm. · a central issue: vấn đề chủ yếu. · Danh từ: center (Mỹ), centre (Anh).",
-   "b": 789.26,
-   "ch": 793.24,
-   "d": 796.24
+   "anh": "anh/819.webp",
+   "bds": [
+    "The lot is in a central location.",
+    "(Lô đất ở vị trí trung tâm.)"
+   ],
+   "b": 1168.83,
+   "ch": 1172.81,
+   "d": 1175.81
   },
   {
    "q": "quote  /kwoʊt/",
@@ -601,9 +846,14 @@
     "(Đây là một đoạn trích từ cuốn sách.)"
    ],
    "m": "quote + câu / người: trích dẫn. · a quote from + N: đoạn trích từ. · give a quote: báo giá.",
-   "b": 805.29,
-   "ch": 808.88,
-   "d": 811.88
+   "anh": "anh/820.webp",
+   "bds": [
+    "Can you give me a quote for this lot?",
+    "(Anh báo giá lô này cho tôi được không?)"
+   ],
+   "b": 1192.01,
+   "ch": 1195.6,
+   "d": 1198.6
   }
  ]
 });

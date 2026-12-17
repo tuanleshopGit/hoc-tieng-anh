@@ -1,8 +1,8 @@
 (window.BAI=window.BAI||[]).push({
  "ma": "tu-19",
  "ten": "Từ mới buổi 19 (621–670)",
- "dai": 823.16,
- "ket": 816.99,
+ "dai": 1235.67,
+ "ket": 1229.5,
  "nhan_m": "Cách dùng",
  "cau": [
   {
@@ -13,6 +13,11 @@
     "(Cô ấy là một nhà lãnh đạo mạnh mẽ.)"
    ],
    "m": "a strong / good leader: nhà lãnh đạo mạnh / giỏi. · team leader: trưởng nhóm. · market leader: dẫn đầu thị trường. Động từ: lead.",
+   "anh": "anh/621.webp",
+   "bds": [
+    "He is a leader in the local land market.",
+    "(Ông ấy dẫn đầu thị trường đất ở địa phương.)"
+   ],
    "b": 13.49,
    "ch": 16.82,
    "d": 19.82
@@ -25,9 +30,14 @@
     "(Đừng nói chuyện với người lạ.)"
    ],
    "m": "a complete stranger: người hoàn toàn xa lạ. · I'm a stranger here: Tôi không phải người ở đây. · Tính từ gốc: strange (lạ).",
-   "b": 29.58,
-   "ch": 33.48,
-   "d": 36.48
+   "anh": "anh/622.webp",
+   "bds": [
+    "Don't send money to a stranger.",
+    "(Đừng chuyển tiền cho người lạ.)"
+   ],
+   "b": 37.87,
+   "ch": 41.77,
+   "d": 44.77
   },
   {
    "q": "further  /ˈfɝː.ðɚ/",
@@ -37,9 +47,14 @@
     "(Tôi cần thêm thông tin.)"
    ],
    "m": "further information / details: thêm thông tin / chi tiết. · further from + nơi: xa hơn. · until further notice: cho đến khi có thông báo mới.",
-   "b": 44.45,
-   "ch": 47.82,
-   "d": 50.82
+   "anh": "anh/623.webp",
+   "bds": [
+    "The land further from the road is cheaper.",
+    "(Đất xa đường hơn thì rẻ hơn.)"
+   ],
+   "b": 59.41,
+   "ch": 62.78,
+   "d": 65.78
   },
   {
    "q": "wake  /weɪk/",
@@ -49,9 +64,14 @@
     "(Tôi thức dậy sớm mỗi sáng.)"
    ],
    "m": "wake up: thức dậy. · wake + người + up: đánh thức ai. · Quá khứ: woke, woken.",
-   "b": 59.98,
-   "ch": 63.2,
-   "d": 66.2
+   "anh": "anh/624.webp",
+   "bds": [
+    "The client woke me up at six to ask about the land.",
+    "(Khách đánh thức tôi lúc sáu giờ để hỏi về lô đất.)"
+   ],
+   "b": 83.28,
+   "ch": 86.5,
+   "d": 89.5
   },
   {
    "q": "happen  /ˈhæp.ən/",
@@ -61,9 +81,14 @@
     "(Chuyện gì đã xảy ra?)"
    ],
    "m": "What happened?: Chuyện gì đã xảy ra? · happen to + người: xảy ra với ai. · happen to + V: tình cờ (I happened to see him).",
-   "b": 75.18,
-   "ch": 78.67,
-   "d": 81.67
+   "anh": "anh/625.webp",
+   "bds": [
+    "What happens if the bank says no?",
+    "(Chuyện gì xảy ra nếu ngân hàng từ chối?)"
+   ],
+   "b": 108.51,
+   "ch": 112.0,
+   "d": 115.0
   },
   {
    "q": "try  /traɪ/",
@@ -73,9 +98,14 @@
     "(Xin vui lòng thử lại.)"
    ],
    "m": "try to + V: cố gắng làm gì. · try + V-ing: thử làm gì. · try on: mặc thử. Quá khứ: tried.",
-   "b": 87.75,
-   "ch": 91.19,
-   "d": 94.19
+   "anh": "anh/626.webp",
+   "bds": [
+    "Try to see the land before you pay.",
+    "(Cố gắng xem đất trước khi trả tiền.)"
+   ],
+   "b": 128.94,
+   "ch": 132.38,
+   "d": 135.38
   },
   {
    "q": "quiet  /ˈkwaɪ.ət/",
@@ -85,9 +115,14 @@
     "(Xin vui lòng giữ yên lặng.)"
    ],
    "m": "Be quiet!: Im lặng nào! · a quiet area / street: khu / phố yên tĩnh. · Đừng nhầm với quite (khá): CUAI(t).",
-   "b": 101.76,
-   "ch": 105.04,
-   "d": 108.04
+   "anh": "anh/627.webp",
+   "bds": [
+    "This street is quiet and safe.",
+    "(Con phố này yên tĩnh và an toàn.)"
+   ],
+   "b": 150.71,
+   "ch": 153.99,
+   "d": 156.99
   },
   {
    "q": "white  /waɪt/",
@@ -97,9 +132,14 @@
     "(Tuyết màu trắng.)"
    ],
    "m": "white + N: cái gì màu trắng. · in white: mặc đồ trắng. · black and white: đen trắng.",
-   "b": 116.22,
-   "ch": 119.65,
-   "d": 122.65
+   "anh": "anh/628.webp",
+   "bds": [
+    "The white house on the corner is for sale.",
+    "(Ngôi nhà trắng ở góc phố đang được bán.)"
+   ],
+   "b": 172.76,
+   "ch": 176.19,
+   "d": 179.19
   },
   {
    "q": "bird  /bɝːd/",
@@ -109,9 +149,14 @@
     "(Tôi đã nhìn thấy một con chim đẹp.)"
    ],
    "m": "birds sing / fly: chim hót / bay. · an early bird: người dậy sớm. · Thành ngữ: kill two birds with one stone = một công đôi việc.",
-   "b": 130.6,
-   "ch": 133.94,
-   "d": 136.94
+   "anh": "anh/629.webp",
+   "bds": [
+    "You can hear birds every morning here.",
+    "(Ở đây sáng nào cũng nghe tiếng chim.)"
+   ],
+   "b": 195.85,
+   "ch": 199.19,
+   "d": 202.19
   },
   {
    "q": "language  /ˈlæŋ.ɡwɪdʒ/",
@@ -121,9 +166,14 @@
     "(Tiếng Anh là một ngôn ngữ toàn cầu.)"
    ],
    "m": "speak a language: nói một ngôn ngữ. · foreign language: ngoại ngữ. · body language: ngôn ngữ cơ thể.",
-   "b": 146.08,
-   "ch": 149.86,
-   "d": 152.86
+   "anh": "anh/630.webp",
+   "bds": [
+    "Land has its own language: red book, road width, direction.",
+    "(Đất có ngôn ngữ riêng: sổ đỏ, mặt đường, hướng nhà.)"
+   ],
+   "b": 219.13,
+   "ch": 222.91,
+   "d": 225.91
   },
   {
    "q": "course  /kɔːrs/",
@@ -133,9 +183,14 @@
     "(Tôi đang tham gia một khóa học tiếng Anh.)"
    ],
    "m": "take a course: tham gia khoá học. · of course: tất nhiên. · main course: món chính.",
-   "b": 162.62,
-   "ch": 166.48,
-   "d": 169.48
+   "anh": "anh/631.webp",
+   "bds": [
+    "I took a course on real estate law.",
+    "(Tôi đã học một khóa về luật bất động sản.)"
+   ],
+   "b": 247.2,
+   "ch": 251.06,
+   "d": 254.06
   },
   {
    "q": "borrow  /ˈbɑːr.oʊ/",
@@ -145,9 +200,14 @@
     "(Tôi có thể mượn bút của bạn không?)"
    ],
    "m": "borrow + N + from + người: mượn / vay của ai. · lend: cho mượn (ngược nghĩa). · borrow money from the bank: vay ngân hàng.",
-   "b": 178.92,
-   "ch": 182.41,
-   "d": 185.41
+   "anh": "anh/632.webp",
+   "bds": [
+    "Many buyers borrow money from the bank.",
+    "(Nhiều người mua vay tiền ngân hàng.)"
+   ],
+   "b": 271.73,
+   "ch": 275.22,
+   "d": 278.22
   },
   {
    "q": "operation  /ˌɑː.pəˈreɪ.ʃən/",
@@ -157,9 +217,14 @@
     "(Hệ thống ngừng hoạt động hôm qua.)"
    ],
    "m": "in operation: đang hoạt động. · have an operation: phẫu thuật. · Động từ: operate.",
-   "b": 193.73,
-   "ch": 197.77,
-   "d": 200.77
+   "anh": "anh/633.webp",
+   "bds": [
+    "The new airport will start operation in two years.",
+    "(Sân bay mới sẽ đi vào hoạt động sau hai năm.)"
+   ],
+   "b": 294.13,
+   "ch": 298.17,
+   "d": 301.17
   },
   {
    "q": "job  /dʒɑːb/",
@@ -169,9 +234,14 @@
     "(Tôi có một công việc mới.)"
    ],
    "m": "get / lose a job: có / mất việc. · a full-time / part-time job: việc toàn / bán thời gian. · Good job!: Làm tốt lắm!",
-   "b": 212.62,
-   "ch": 215.98,
-   "d": 218.98
+   "anh": "anh/634.webp",
+   "bds": [
+    "My job is to help you find the right land.",
+    "(Việc của tôi là giúp anh tìm đúng mảnh đất.)"
+   ],
+   "b": 323.18,
+   "ch": 326.54,
+   "d": 329.54
   },
   {
    "q": "lack  /læk/",
@@ -181,9 +251,14 @@
     "(Có sự thiếu hụt nước.)"
    ],
    "m": "a lack of + N: sự thiếu. · lack + N (động từ, không có \"of\"): lack experience. · for lack of: vì thiếu.",
-   "b": 227.18,
-   "ch": 230.82,
-   "d": 233.82
+   "anh": "anh/635.webp",
+   "bds": [
+    "The lack of roads keeps prices low.",
+    "(Thiếu đường xá nên giá còn thấp.)"
+   ],
+   "b": 346.82,
+   "ch": 350.46,
+   "d": 353.46
   },
   {
    "q": "airport  /ˈer.pɔːrt/",
@@ -193,9 +268,14 @@
     "(Sân bay ở xa thành phố.)"
    ],
    "m": "at the airport: ở sân bay. · near the airport: gần sân bay. · airline: hãng bay; airplane: máy bay.",
-   "b": 243.13,
-   "ch": 246.8,
-   "d": 249.8
+   "anh": "anh/636.webp",
+   "bds": [
+    "The land is ten minutes from Noi Bai airport.",
+    "(Lô đất cách sân bay Nội Bài mười phút.)"
+   ],
+   "b": 370.37,
+   "ch": 374.04,
+   "d": 377.04
   },
   {
    "q": "climb  /klaɪm/",
@@ -205,9 +285,14 @@
     "(Họ đã leo lên núi.)"
    ],
    "m": "climb a mountain / tree: leo núi / trèo cây. · prices climb: giá leo thang. · Chữ \"b\" câm: CLAIM.",
-   "b": 258.88,
-   "ch": 262.45,
-   "d": 265.45
+   "anh": "anh/637.webp",
+   "bds": [
+    "Land prices climbed fast this year.",
+    "(Giá đất tăng nhanh năm nay.)"
+   ],
+   "b": 394.93,
+   "ch": 398.5,
+   "d": 401.5
   },
   {
    "q": "top  /tɑːp/",
@@ -217,9 +302,14 @@
     "(Khung cảnh từ trên đỉnh rất tuyệt vời.)"
    ],
    "m": "at the top of + N: ở trên cùng / đỉnh của. · on top of: ở trên. · top + N: hàng đầu (top choice).",
-   "b": 274.23,
-   "ch": 277.62,
-   "d": 280.62
+   "anh": "anh/638.webp",
+   "bds": [
+    "From the top of the hill, you can see the whole lake.",
+    "(Từ đỉnh đồi anh nhìn thấy cả hồ.)"
+   ],
+   "b": 417.69,
+   "ch": 421.08,
+   "d": 424.08
   },
   {
    "q": "still  /stɪl/",
@@ -229,9 +319,14 @@
     "(Tôi vẫn đang đợi.)"
    ],
    "m": "Đứng trước động từ thường, sau \"be\": I still love it / I am still here. · still + so sánh hơn: còn … hơn nữa. · Tính từ: still = yên, tĩnh.",
-   "b": 292.77,
-   "ch": 296.45,
-   "d": 299.45
+   "anh": "anh/639.webp",
+   "bds": [
+    "The lot is still available.",
+    "(Lô đất vẫn còn.)"
+   ],
+   "b": 444.9,
+   "ch": 448.58,
+   "d": 451.58
   },
   {
    "q": "around  /əˈraʊnd/",
@@ -241,9 +336,14 @@
     "(Bọn trẻ đang chơi xung quanh nhà.)"
    ],
    "m": "around + nơi: quanh (around the house). · around + số: khoảng (around two billion). · look around: nhìn quanh, xem quanh.",
-   "b": 307.42,
-   "ch": 311.08,
-   "d": 314.08
+   "anh": "anh/640.webp",
+   "bds": [
+    "The price is around two billion dong.",
+    "(Giá khoảng hai tỷ đồng.)"
+   ],
+   "b": 465.37,
+   "ch": 469.03,
+   "d": 472.03
   },
   {
    "q": "lose  /luːz/",
@@ -253,9 +353,14 @@
     "(Đừng làm mất chìa khóa của bạn.)"
    ],
    "m": "lose + vật: làm mất (lose my keys). · lose a game: thua trận. · Quá khứ: lost. Đừng nhầm loose /luːs/ (lỏng).",
-   "b": 324.92,
-   "ch": 328.82,
-   "d": 331.82
+   "anh": "anh/641.webp",
+   "bds": [
+    "If you wait too long, you may lose this lot.",
+    "(Chờ lâu quá thì anh có thể mất lô này.)"
+   ],
+   "b": 490.08,
+   "ch": 493.98,
+   "d": 496.98
   },
   {
    "q": "passport  /ˈpæs.pɔːrt/",
@@ -265,9 +370,14 @@
     "(Tôi cần gia hạn hộ chiếu.)"
    ],
    "m": "renew / apply for a passport: gia hạn / làm hộ chiếu. · passport number: số hộ chiếu. · show your passport: xuất trình hộ chiếu.",
-   "b": 341.05,
-   "ch": 345.01,
-   "d": 348.01
+   "anh": "anh/642.webp",
+   "bds": [
+    "Foreign buyers need a passport to sign.",
+    "(Người mua nước ngoài cần hộ chiếu để ký.)"
+   ],
+   "b": 514.78,
+   "ch": 518.74,
+   "d": 521.74
   },
   {
    "q": "apply  /əˈplaɪ/",
@@ -277,9 +387,14 @@
     "(Tôi muốn nộp đơn xin việc này.)"
    ],
    "m": "apply for + N: nộp đơn xin (apply for a job / a loan). · apply to + N: áp dụng cho. · Danh từ: application.",
-   "b": 356.51,
-   "ch": 360.39,
-   "d": 363.39
+   "anh": "anh/643.webp",
+   "bds": [
+    "You can apply for a bank loan for this lot.",
+    "(Anh có thể nộp đơn vay ngân hàng cho lô này.)"
+   ],
+   "b": 538.61,
+   "ch": 542.49,
+   "d": 545.49
   },
   {
    "q": "fully  /ˈfʊl.i/",
@@ -289,9 +404,14 @@
     "(Tôi hoàn toàn hiểu.)"
    ],
    "m": "fully understand: hoàn toàn hiểu. · fully furnished: đầy đủ nội thất. · fully paid: đã trả đủ.",
-   "b": 372.45,
-   "ch": 376.12,
-   "d": 379.12
+   "anh": "anh/644.webp",
+   "bds": [
+    "The land is fully paid and ready to transfer.",
+    "(Đất đã trả đủ tiền, sẵn sàng sang tên.)"
+   ],
+   "b": 563.76,
+   "ch": 567.43,
+   "d": 570.43
   },
   {
    "q": "next to  /ˈnekst tuː/",
@@ -301,9 +421,14 @@
     "(Ngân hàng ở bên cạnh bưu điện.)"
    ],
    "m": "next to + N: ngay bên cạnh. · Gần nghĩa: beside. · next to nothing: gần như không có gì.",
-   "b": 387.32,
-   "ch": 391.53,
-   "d": 394.53
+   "anh": "anh/645.webp",
+   "bds": [
+    "The lot is next to the new road.",
+    "(Lô đất nằm sát đường mới.)"
+   ],
+   "b": 587.94,
+   "ch": 592.15,
+   "d": 595.15
   },
   {
    "q": "upset  /ʌpˈset/",
@@ -313,9 +438,14 @@
     "(Cô ấy đã buồn bã về tin tức đó.)"
    ],
    "m": "be upset about / with + N: buồn / bực về điều gì. · an upset stomach: đau bụng. · Động từ: upset (làm ai buồn).",
-   "b": 404.66,
-   "ch": 408.64,
-   "d": 411.64
+   "anh": "anh/646.webp",
+   "bds": [
+    "The buyer was upset because the price went up.",
+    "(Người mua buồn vì giá tăng.)"
+   ],
+   "b": 611.93,
+   "ch": 615.91,
+   "d": 618.91
   },
   {
    "q": "responsible  /rɪˈspɑːn.sə.bəl/",
@@ -325,9 +455,14 @@
     "(Anh ấy chịu trách nhiệm cho dự án này.)"
    ],
    "m": "be responsible for + N / V-ing: chịu trách nhiệm về. · a responsible person: người có trách nhiệm. · Danh từ: responsibility.",
-   "b": 422.44,
-   "ch": 426.71,
-   "d": 429.71
+   "anh": "anh/647.webp",
+   "bds": [
+    "I am responsible for all the papers.",
+    "(Tôi chịu trách nhiệm toàn bộ giấy tờ.)"
+   ],
+   "b": 638.26,
+   "ch": 642.53,
+   "d": 645.53
   },
   {
    "q": "confirm  /kənˈfɝːm/",
@@ -337,9 +472,14 @@
     "(Xin vui lòng xác nhận đặt phòng của bạn.)"
    ],
    "m": "confirm + N: xác nhận (confirm a booking). · confirm that + mệnh đề. · Danh từ: confirmation.",
-   "b": 440.86,
-   "ch": 444.93,
-   "d": 447.93
+   "anh": "anh/648.webp",
+   "bds": [
+    "Please confirm the meeting time with the owner.",
+    "(Anh xác nhận giờ gặp với chủ đất nhé.)"
+   ],
+   "b": 664.52,
+   "ch": 668.59,
+   "d": 671.59
   },
   {
    "q": "budget  /ˈbʌdʒ.ɪt/",
@@ -349,9 +489,14 @@
     "(Chúng ta cần phải ở trong phạm vi ngân sách.)"
    ],
    "m": "on a budget: chi tiêu tiết kiệm. · within / over budget: trong / vượt ngân sách. · What's your budget?: Anh dự tính bao nhiêu tiền?",
-   "b": 457.21,
-   "ch": 461.15,
-   "d": 464.15
+   "anh": "anh/649.webp",
+   "bds": [
+    "What is your budget for the land?",
+    "(Ngân sách của anh cho lô đất là bao nhiêu?)"
+   ],
+   "b": 689.01,
+   "ch": 692.95,
+   "d": 695.95
   },
   {
    "q": "approve  /əˈpruːv/",
@@ -361,9 +506,14 @@
     "(Họ đã phê duyệt đề xuất của chúng tôi.)"
    ],
    "m": "approve + N: phê duyệt (approve a plan). · approve of + N/người: tán thành. · Danh từ: approval.",
-   "b": 474.98,
-   "ch": 478.36,
-   "d": 481.36
+   "anh": "anh/650.webp",
+   "bds": [
+    "The bank approved the loan today.",
+    "(Ngân hàng đã duyệt khoản vay hôm nay.)"
+   ],
+   "b": 715.19,
+   "ch": 718.57,
+   "d": 721.57
   },
   {
    "q": "debate  /dɪˈbeɪt/",
@@ -373,9 +523,14 @@
     "(Đã có một cuộc tranh luận gay gắt.)"
    ],
    "m": "a heated debate: cuộc tranh luận gay gắt. · debate about / over + N: tranh luận về. · open to debate: còn bàn cãi.",
-   "b": 491.19,
-   "ch": 495.05,
-   "d": 498.05
+   "anh": "anh/651.webp",
+   "bds": [
+    "There is a debate about the new road plan.",
+    "(Đang có tranh luận về quy hoạch con đường mới.)"
+   ],
+   "b": 738.93,
+   "ch": 742.79,
+   "d": 745.79
   },
   {
    "q": "emphasize  /ˈem.fə.saɪz/",
@@ -385,9 +540,14 @@
     "(Tôi muốn nhấn mạnh điểm này.)"
    ],
    "m": "emphasize + N: nhấn mạnh điều gì. · emphasize that + mệnh đề. · Danh từ: emphasis.",
-   "b": 507.7,
-   "ch": 512.05,
-   "d": 515.05
+   "anh": "anh/652.webp",
+   "bds": [
+    "I want to emphasize that the land has a red book.",
+    "(Tôi muốn nhấn mạnh là đất đã có sổ đỏ.)"
+   ],
+   "b": 764.07,
+   "ch": 768.42,
+   "d": 771.42
   },
   {
    "q": "request  /rɪˈkwest/",
@@ -397,9 +557,14 @@
     "(Đây là một yêu cầu đặc biệt.)"
    ],
    "m": "make a request: đưa ra yêu cầu. · at your request: theo yêu cầu của bạn. · request + N (động từ, không có \"for\").",
-   "b": 523.0,
-   "ch": 527.09,
-   "d": 530.09
+   "anh": "anh/653.webp",
+   "bds": [
+    "The buyer made a request for a lower price.",
+    "(Người mua đề nghị giảm giá.)"
+   ],
+   "b": 788.67,
+   "ch": 792.76,
+   "d": 795.76
   },
   {
    "q": "advise  /ədˈvaɪz/",
@@ -409,9 +574,14 @@
     "(Tôi khuyên bạn nên học hành chăm chỉ.)"
    ],
    "m": "advise + người + to + V: khuyên ai làm gì. · advise against + V-ing: khuyên không nên. · Danh từ: advice /ədˈvaɪs/ (không đếm được).",
-   "b": 540.62,
-   "ch": 544.83,
-   "d": 547.83
+   "anh": "anh/654.webp",
+   "bds": [
+    "I advise you to check the planning map first.",
+    "(Tôi khuyên anh xem bản đồ quy hoạch trước.)"
+   ],
+   "b": 814.24,
+   "ch": 818.45,
+   "d": 821.45
   },
   {
    "q": "position  /pəˈzɪʃ.ən/",
@@ -421,9 +591,14 @@
     "(Vị trí của bạn trong công ty là gì?)"
    ],
    "m": "a good position: vị trí tốt. · position in the company: chức vụ trong công ty. · in a position to + V: có khả năng làm gì.",
-   "b": 557.51,
-   "ch": 561.58,
-   "d": 564.58
+   "anh": "anh/655.webp",
+   "bds": [
+    "This lot has a great position on the corner.",
+    "(Lô này có vị trí đẹp ở góc đường.)"
+   ],
+   "b": 839.96,
+   "ch": 844.03,
+   "d": 847.03
   },
   {
    "q": "explain  /ɪkˈspleɪn/",
@@ -433,9 +608,14 @@
     "(Bạn có thể giải thích lại điều đó không?)"
    ],
    "m": "explain + N + to + người: giải thích điều gì cho ai (KHÔNG nói \"explain me\"). · explain why / how… · Danh từ: explanation.",
-   "b": 574.4,
-   "ch": 578.61,
-   "d": 581.61
+   "anh": "anh/656.webp",
+   "bds": [
+    "Let me explain the price of each lot.",
+    "(Để tôi giải thích giá từng lô.)"
+   ],
+   "b": 865.67,
+   "ch": 869.88,
+   "d": 872.88
   },
   {
    "q": "presentation  /ˌprez.ənˈteɪ.ʃən/",
@@ -445,9 +625,14 @@
     "(Ngày mai tôi có một bài thuyết trình.)"
    ],
    "m": "give / make a presentation: thuyết trình. · a product presentation: buổi giới thiệu sản phẩm. · Động từ: present.",
-   "b": 590.34,
-   "ch": 594.67,
-   "d": 597.67
+   "anh": "anh/657.webp",
+   "bds": [
+    "I made a short presentation about the project.",
+    "(Tôi làm một bài thuyết trình ngắn về dự án.)"
+   ],
+   "b": 889.26,
+   "ch": 893.59,
+   "d": 896.59
   },
   {
    "q": "successfully  /səkˈses.fəl.i/",
@@ -457,9 +642,14 @@
     "(Họ đã hoàn thành dự án thành công.)"
    ],
    "m": "Đứng trước / sau động từ: successfully complete / complete successfully. · Tính từ: successful. Danh từ: success. · Động từ: succeed.",
-   "b": 608.26,
-   "ch": 612.64,
-   "d": 615.64
+   "anh": "anh/658.webp",
+   "bds": [
+    "We successfully sold the land in two days.",
+    "(Chúng tôi bán thành công lô đất trong hai ngày.)"
+   ],
+   "b": 916.34,
+   "ch": 920.72,
+   "d": 923.72
   },
   {
    "q": "right  /raɪt/",
@@ -469,9 +659,14 @@
     "(Bạn đúng.)"
    ],
    "m": "You're right: Bạn đúng. · on the right: bên phải; right now: ngay bây giờ. · land use right: quyền sử dụng đất.",
-   "b": 626.02,
-   "ch": 629.8,
-   "d": 632.8
+   "anh": "anh/659.webp",
+   "bds": [
+    "You have the right to see all the papers.",
+    "(Anh có quyền xem toàn bộ giấy tờ.)"
+   ],
+   "b": 943.23,
+   "ch": 947.01,
+   "d": 950.01
   },
   {
    "q": "wonder  /ˈwʌn.dɚ/",
@@ -481,9 +676,14 @@
     "(Tôi tự hỏi chuyện gì đã xảy ra.)"
    ],
    "m": "I wonder + what / why / if…: tôi tự hỏi… · No wonder…: Thảo nào… · Tính từ: wonderful.",
-   "b": 641.76,
-   "ch": 645.6,
-   "d": 648.6
+   "anh": "anh/660.webp",
+   "bds": [
+    "I wonder why this lot is so cheap.",
+    "(Tôi tự hỏi sao lô này rẻ thế.)"
+   ],
+   "b": 967.04,
+   "ch": 970.88,
+   "d": 973.88
   },
   {
    "q": "true  /truː/",
@@ -493,9 +693,14 @@
     "(Điều đó có thật không?)"
    ],
    "m": "Is that true?: Có thật không? · come true: thành sự thật (dream comes true). · Danh từ: truth. Trạng từ: truly.",
-   "b": 658.53,
-   "ch": 662.44,
-   "d": 665.44
+   "anh": "anh/661.webp",
+   "bds": [
+    "Is it true that a new road is coming?",
+    "(Có thật là sắp có đường mới không?)"
+   ],
+   "b": 991.59,
+   "ch": 995.5,
+   "d": 998.5
   },
   {
    "q": "concern  /kənˈsɝːn/",
@@ -505,9 +710,14 @@
     "(Đó là một mối lo ngại lớn.)"
    ],
    "m": "a big concern: mối lo lớn. · be concerned about + N: lo lắng về. · as far as … is concerned: về phần…",
-   "b": 672.32,
-   "ch": 676.37,
-   "d": 679.37
+   "anh": "anh/662.webp",
+   "bds": [
+    "My only concern is the narrow road.",
+    "(Mối lo duy nhất của tôi là đường hẹp.)"
+   ],
+   "b": 1013.2,
+   "ch": 1017.25,
+   "d": 1020.25
   },
   {
    "q": "machine  /məˈʃiːn/",
@@ -517,9 +727,14 @@
     "(Đây là một cỗ máy phức tạp.)"
    ],
    "m": "washing machine: máy giặt. · by machine: bằng máy. · Nhấn âm 2: mơ-SIN.",
-   "b": 689.49,
-   "ch": 693.41,
-   "d": 696.41
+   "anh": "anh/663.webp",
+   "bds": [
+    "The machines are clearing the land now.",
+    "(Máy móc đang san lấp mặt bằng.)"
+   ],
+   "b": 1038.56,
+   "ch": 1042.48,
+   "d": 1045.48
   },
   {
    "q": "train  /treɪn/",
@@ -529,9 +744,14 @@
     "(Tôi đi làm bằng tàu hỏa.)"
    ],
    "m": "by train: bằng tàu hoả. · train station: ga tàu. · train + người: đào tạo ai. Danh từ: training.",
-   "b": 705.9,
-   "ch": 709.67,
-   "d": 712.67
+   "anh": "anh/664.webp",
+   "bds": [
+    "We train new agents every month.",
+    "(Chúng tôi đào tạo môi giới mới mỗi tháng.)"
+   ],
+   "b": 1062.54,
+   "ch": 1066.31,
+   "d": 1069.31
   },
   {
    "q": "why  /waɪ/",
@@ -541,9 +761,14 @@
     "(Tại sao bạn đến muộn?)"
    ],
    "m": "Why + trợ động từ + S + V?: Tại sao…? · Why not?: Sao không? · the reason why: lý do tại sao.",
-   "b": 722.4,
-   "ch": 725.97,
-   "d": 728.97
+   "anh": "anh/665.webp",
+   "bds": [
+    "Why is this side of the road more expensive?",
+    "(Tại sao bên này đường lại đắt hơn?)"
+   ],
+   "b": 1086.44,
+   "ch": 1090.01,
+   "d": 1093.01
   },
   {
    "q": "app  /æp/",
@@ -553,9 +778,14 @@
     "(Tôi đã tải xuống một ứng dụng mới.)"
    ],
    "m": "download / install an app: tải / cài ứng dụng. · app = application. · open the app: mở ứng dụng.",
-   "b": 737.4,
-   "ch": 740.99,
-   "d": 743.99
+   "anh": "anh/666.webp",
+   "bds": [
+    "You can see the land on the map app.",
+    "(Anh có thể xem lô đất trên ứng dụng bản đồ.)"
+   ],
+   "b": 1109.42,
+   "ch": 1113.01,
+   "d": 1116.01
   },
   {
    "q": "surprised  /sɚˈpraɪzd/",
@@ -565,9 +795,14 @@
     "(Tôi đã ngạc nhiên khi nhìn thấy anh ấy.)"
    ],
    "m": "be surprised at / by + N: ngạc nhiên vì. · be surprised to + V: ngạc nhiên khi. · surprised (người cảm thấy) ≠ surprising (sự việc gây ngạc nhiên).",
-   "b": 752.46,
-   "ch": 756.72,
-   "d": 759.72
+   "anh": "anh/667.webp",
+   "bds": [
+    "The buyer was surprised by the low price.",
+    "(Người mua ngạc nhiên vì giá rẻ.)"
+   ],
+   "b": 1133.04,
+   "ch": 1137.3,
+   "d": 1140.3
   },
   {
    "q": "director  /dəˈrek.tɚ/",
@@ -577,9 +812,14 @@
     "(Cô ấy là giám đốc của công ty.)"
    ],
    "m": "the director of + công ty: giám đốc của. · sales director: giám đốc kinh doanh. · film director: đạo diễn phim.",
-   "b": 769.26,
-   "ch": 773.09,
-   "d": 776.09
+   "anh": "anh/668.webp",
+   "bds": [
+    "The director of the project will meet us.",
+    "(Giám đốc dự án sẽ gặp chúng ta.)"
+   ],
+   "b": 1157.87,
+   "ch": 1161.7,
+   "d": 1164.7
   },
   {
    "q": "office  /ˈɑː.fɪs/",
@@ -589,9 +829,14 @@
     "(Tôi làm việc trong một văn phòng.)"
    ],
    "m": "in the office / at the office: ở văn phòng. · post office: bưu điện. · office building: toà nhà văn phòng.",
-   "b": 785.95,
-   "ch": 790.14,
-   "d": 793.14
+   "anh": "anh/669.webp",
+   "bds": [
+    "Come to my office to sign the contract.",
+    "(Anh đến văn phòng tôi để ký hợp đồng.)"
+   ],
+   "b": 1183.04,
+   "ch": 1187.23,
+   "d": 1190.23
   },
   {
    "q": "system  /ˈsɪs.təm/",
@@ -601,9 +846,14 @@
     "(Hệ thống máy tính bị lỗi.)"
    ],
    "m": "computer system: hệ thống máy tính. · road / water system: hệ thống đường / nước. · Tính từ: systematic (có hệ thống).",
-   "b": 801.37,
-   "ch": 805.73,
-   "d": 808.73
+   "anh": "anh/670.webp",
+   "bds": [
+    "The new drainage system is ready.",
+    "(Hệ thống thoát nước mới đã xong.)"
+   ],
+   "b": 1206.75,
+   "ch": 1211.11,
+   "d": 1214.11
   }
  ]
 });

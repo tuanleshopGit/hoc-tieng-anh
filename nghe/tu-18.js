@@ -1,8 +1,8 @@
 (window.BAI=window.BAI||[]).push({
  "ma": "tu-18",
  "ten": "Từ mới buổi 18 (571–620)",
- "dai": 810.25,
- "ket": 804.27,
+ "dai": 1238.63,
+ "ket": 1232.65,
  "nhan_m": "Cách dùng",
  "cau": [
   {
@@ -13,6 +13,11 @@
     "(Chúng tôi đang lên kế hoạch cho một chuyến đi.)"
    ],
    "m": "take / go on a trip: đi một chuyến. · a business trip: chuyến công tác. · a day trip: chuyến đi trong ngày.",
+   "anh": "anh/571.webp",
+   "bds": [
+    "I took a trip to see the land in Soc Son.",
+    "(Tôi đi một chuyến để xem đất ở Sóc Sơn.)"
+   ],
    "b": 13.59,
    "ch": 16.46,
    "d": 19.46
@@ -25,9 +30,14 @@
     "(Tôi trễ làm rồi.)"
    ],
    "m": "be late for + N: trễ cái gì (late for work). · late at night: khuya. · lately = gần đây (KHÔNG phải \"muộn\").",
-   "b": 29.16,
-   "ch": 32.49,
-   "d": 35.49
+   "anh": "anh/572.webp",
+   "bds": [
+    "Sorry, I'm late. The client is waiting at the lot.",
+    "(Xin lỗi, tôi đến muộn. Khách đang đợi ở lô đất.)"
+   ],
+   "b": 38.07,
+   "ch": 41.4,
+   "d": 44.4
   },
   {
    "q": "turn  /tɝːn/",
@@ -37,9 +47,14 @@
     "(Rẽ trái ở góc đường.)"
    ],
    "m": "turn left / right: rẽ trái / phải. · turn on / off: bật / tắt. · It's your turn: Đến lượt bạn.",
-   "b": 43.49,
-   "ch": 46.86,
-   "d": 49.86
+   "anh": "anh/573.webp",
+   "bds": [
+    "Turn right, and the land is next to the school.",
+    "(Rẽ phải, lô đất nằm cạnh trường học.)"
+   ],
+   "b": 62.29,
+   "ch": 65.66,
+   "d": 68.66
   },
   {
    "q": "campaign  /kæmˈpeɪn/",
@@ -49,9 +64,14 @@
     "(Họ đang thực hiện một chiến dịch.)"
    ],
    "m": "run / launch a campaign: chạy / mở chiến dịch. · an ad campaign: chiến dịch quảng cáo. · Chữ \"g\" câm: kem-PÂYN.",
-   "b": 59.99,
-   "ch": 63.66,
-   "d": 66.66
+   "anh": "anh/574.webp",
+   "bds": [
+    "We are running an ad campaign for this project.",
+    "(Chúng tôi đang chạy chiến dịch quảng cáo cho dự án này.)"
+   ],
+   "b": 87.9,
+   "ch": 91.57,
+   "d": 94.57
   },
   {
    "q": "sit  /sɪt/",
@@ -61,9 +81,14 @@
     "(Xin vui lòng ngồi xuống.)"
    ],
    "m": "sit down: ngồi xuống. · sit on / in + N: ngồi trên / trong. · Quá khứ: sat.",
-   "b": 75.16,
-   "ch": 78.73,
-   "d": 81.73
+   "anh": "anh/575.webp",
+   "bds": [
+    "Let's sit down and talk about the price.",
+    "(Chúng ta ngồi xuống bàn về giá nhé.)"
+   ],
+   "b": 113.02,
+   "ch": 116.59,
+   "d": 119.59
   },
   {
    "q": "feel  /fiːl/",
@@ -73,9 +98,14 @@
     "(Tôi cảm thấy hạnh phúc.)"
    ],
    "m": "feel + tính từ: cảm thấy (feel happy). · feel like + V-ing: muốn làm gì. · Quá khứ: felt. Danh từ: feeling.",
-   "b": 88.42,
-   "ch": 92.04,
-   "d": 95.04
+   "anh": "anh/576.webp",
+   "bds": [
+    "The buyer feels happy with this location.",
+    "(Người mua cảm thấy hài lòng với vị trí này.)"
+   ],
+   "b": 134.14,
+   "ch": 137.76,
+   "d": 140.76
   },
   {
    "q": "carry  /ˈker.i/",
@@ -85,9 +115,14 @@
     "(Bạn có thể mang cái này giúp tôi không?)"
    ],
    "m": "carry + vật: mang theo. · carry on: tiếp tục. · carry out: thực hiện (carry out a plan).",
-   "b": 102.22,
-   "ch": 105.52,
-   "d": 108.52
+   "anh": "anh/577.webp",
+   "bds": [
+    "Please carry the red book when you come.",
+    "(Anh nhớ mang sổ đỏ khi đến nhé.)"
+   ],
+   "b": 156.98,
+   "ch": 160.28,
+   "d": 163.28
   },
   {
    "q": "anywhere  /ˈen.i.wer/",
@@ -97,9 +132,14 @@
     "(Bạn có thể đi bất cứ đâu bạn muốn.)"
    ],
    "m": "Câu hỏi / phủ định: I can't find it anywhere. · Câu khẳng định = bất cứ đâu: go anywhere. · Gần nghĩa: somewhere (đâu đó), everywhere (khắp nơi).",
-   "b": 118.05,
-   "ch": 121.54,
-   "d": 124.54
+   "anh": "anh/578.webp",
+   "bds": [
+    "You can't find a lot this cheap anywhere else.",
+    "(Anh không tìm được lô nào rẻ thế này ở bất cứ đâu khác.)"
+   ],
+   "b": 180.62,
+   "ch": 184.11,
+   "d": 187.11
   },
   {
    "q": "until  /ənˈtɪl/",
@@ -109,9 +149,14 @@
     "(Đợi cho đến khi tôi quay lại.)"
    ],
    "m": "until + thời gian: until Monday. · until + mệnh đề (thì hiện tại, không dùng will): wait until I get back. · not … until: mãi đến … mới.",
-   "b": 133.31,
-   "ch": 136.73,
-   "d": 139.73
+   "anh": "anh/579.webp",
+   "bds": [
+    "The price stays the same until Friday.",
+    "(Giá giữ nguyên cho đến thứ Sáu.)"
+   ],
+   "b": 205.66,
+   "ch": 209.08,
+   "d": 212.08
   },
   {
    "q": "pretty  /ˈprɪt̬.i/",
@@ -121,9 +166,14 @@
     "(Cô ấy là một cô gái xinh xắn.)"
    ],
    "m": "a pretty girl / garden: cô gái / khu vườn xinh. · pretty + tính từ = khá (pretty good, pretty cheap). · pretty much: gần như.",
-   "b": 148.86,
-   "ch": 152.12,
-   "d": 155.12
+   "anh": "anh/580.webp",
+   "bds": [
+    "This lot is pretty big for the price.",
+    "(Lô này khá rộng so với giá tiền.)"
+   ],
+   "b": 229.21,
+   "ch": 232.47,
+   "d": 235.47
   },
   {
    "q": "concentrate  /ˈkɑːn.sən.treɪt/",
@@ -133,9 +183,14 @@
     "(Tôi cần tập trung vào công việc của mình.)"
    ],
    "m": "concentrate on + N / V-ing: tập trung vào. · Danh từ: concentration. · Gần nghĩa: focus on.",
-   "b": 164.73,
-   "ch": 168.63,
-   "d": 171.63
+   "anh": "anh/581.webp",
+   "bds": [
+    "Concentrate on the land near the main road.",
+    "(Hãy tập trung vào đất gần đường lớn.)"
+   ],
+   "b": 253.14,
+   "ch": 257.04,
+   "d": 260.04
   },
   {
    "q": "delay  /dɪˈleɪ/",
@@ -145,9 +200,14 @@
     "(Chuyến bay bị trì hoãn.)"
    ],
    "m": "be delayed: bị hoãn, bị chậm. · without delay: không chậm trễ. · delay + V-ing: hoãn làm gì.",
-   "b": 181.32,
-   "ch": 184.93,
-   "d": 187.93
+   "anh": "anh/582.webp",
+   "bds": [
+    "The bank delayed the loan for a week.",
+    "(Ngân hàng trì hoãn khoản vay một tuần.)"
+   ],
+   "b": 278.24,
+   "ch": 281.85,
+   "d": 284.85
   },
   {
    "q": "countryside  /ˈkʌn.tri.saɪd/",
@@ -157,9 +217,14 @@
     "(Tôi yêu vẻ yên bình của vùng nông thôn.)"
    ],
    "m": "in the countryside: ở miền quê (luôn có \"the\"). · live in the countryside: sống ở quê. · Trái nghĩa: the city.",
-   "b": 197.24,
-   "ch": 201.31,
-   "d": 204.31
+   "anh": "anh/583.webp",
+   "bds": [
+    "Many people want land in the countryside now.",
+    "(Giờ nhiều người muốn mua đất ở vùng quê.)"
+   ],
+   "b": 301.85,
+   "ch": 305.92,
+   "d": 308.92
   },
   {
    "q": "find  /faɪnd/",
@@ -169,9 +234,14 @@
     "(Bạn có thể giúp tôi tìm chìa khóa không?)"
    ],
    "m": "find + N: tìm thấy. · find out: tìm hiểu, phát hiện ra. · find + N + tính từ: thấy cái gì thế nào. Quá khứ: found.",
-   "b": 214.8,
-   "ch": 218.15,
-   "d": 221.15
+   "anh": "anh/584.webp",
+   "bds": [
+    "I found a good lot for you.",
+    "(Tôi đã tìm được một lô đẹp cho anh.)"
+   ],
+   "b": 328.01,
+   "ch": 331.36,
+   "d": 334.36
   },
   {
    "q": "better  /ˈbet̬.ɚ/",
@@ -181,9 +251,14 @@
     "(Bạn có thể làm tốt hơn.)"
    ],
    "m": "So sánh hơn của good / well: better than. · had better + V: tốt hơn nên. · get better: khá lên.",
-   "b": 230.02,
-   "ch": 233.42,
-   "d": 236.42
+   "anh": "anh/585.webp",
+   "bds": [
+    "This lot has a better road than that one.",
+    "(Lô này có đường tốt hơn lô kia.)"
+   ],
+   "b": 349.86,
+   "ch": 353.26,
+   "d": 356.26
   },
   {
    "q": "enjoy  /ɪnˈdʒɔɪ/",
@@ -193,9 +268,14 @@
     "(Tôi thích nghe nhạc.)"
    ],
    "m": "enjoy + V-ing: thích làm gì (KHÔNG dùng to + V). · enjoy yourself: chúc vui vẻ. · Tính từ: enjoyable.",
-   "b": 244.98,
-   "ch": 248.77,
-   "d": 251.77
+   "anh": "anh/586.webp",
+   "bds": [
+    "You can enjoy fresh air on this land.",
+    "(Anh có thể tận hưởng không khí trong lành trên mảnh đất này.)"
+   ],
+   "b": 372.42,
+   "ch": 376.21,
+   "d": 379.21
   },
   {
    "q": "holiday  /ˈhɑː.lə.deɪ/",
@@ -205,9 +285,14 @@
     "(Chúng tôi sẽ đi nghỉ vào tháng tới.)"
    ],
    "m": "on holiday: đang đi nghỉ. · go on holiday: đi nghỉ (Anh); Mỹ hay nói vacation. · public holiday: ngày nghỉ lễ.",
-   "b": 260.33,
-   "ch": 264.0,
-   "d": 267.0
+   "anh": "anh/587.webp",
+   "bds": [
+    "Land prices often go up after the holiday.",
+    "(Giá đất hay tăng sau kỳ nghỉ lễ.)"
+   ],
+   "b": 396.85,
+   "ch": 400.52,
+   "d": 403.52
   },
   {
    "q": "despite  /dɪˈspaɪt/",
@@ -217,9 +302,14 @@
     "(Mặc dù trời mưa, chúng tôi vẫn ra ngoài.)"
    ],
    "m": "despite + N / V-ing (KHÔNG có \"of\"): despite the rain. · Gần nghĩa: in spite of. · although + mệnh đề: although it rained.",
-   "b": 276.91,
-   "ch": 280.6,
-   "d": 283.6
+   "anh": "anh/588.webp",
+   "bds": [
+    "Despite the rain, the client came to see the land.",
+    "(Mặc dù trời mưa, khách vẫn đến xem đất.)"
+   ],
+   "b": 421.82,
+   "ch": 425.51,
+   "d": 428.51
   },
   {
    "q": "sweater  /ˈswet̬.ɚ/",
@@ -229,9 +319,14 @@
     "(Tôi cần mặc một chiếc áo len dài tay.)"
    ],
    "m": "wear / put on a sweater: mặc áo len. · a warm sweater: áo len ấm. · Anh hay gọi là jumper.",
-   "b": 294.28,
-   "ch": 298.32,
-   "d": 301.32
+   "anh": "anh/589.webp",
+   "bds": [
+    "Wear a sweater when we visit the hill land.",
+    "(Mặc áo len khi mình đi xem đất đồi nhé.)"
+   ],
+   "b": 448.84,
+   "ch": 452.88,
+   "d": 455.88
   },
   {
    "q": "decide  /dɪˈsaɪd/",
@@ -241,9 +336,14 @@
     "(Chúng ta cần quyết định phải làm gì.)"
    ],
    "m": "decide to + V: quyết định làm gì. · decide on + N: chọn cái gì. · Danh từ: decision.",
-   "b": 310.41,
-   "ch": 314.15,
-   "d": 317.15
+   "anh": "anh/590.webp",
+   "bds": [
+    "Take your time to decide.",
+    "(Anh cứ thong thả mà quyết định.)"
+   ],
+   "b": 473.34,
+   "ch": 477.08,
+   "d": 480.08
   },
   {
    "q": "chance  /tʃæns/",
@@ -253,9 +353,14 @@
     "(Đây là cơ hội cuối cùng của bạn.)"
    ],
    "m": "a chance to + V: cơ hội để. · by chance: tình cờ. · There's a good chance that…: rất có thể…",
-   "b": 326.05,
-   "ch": 330.02,
-   "d": 333.02
+   "anh": "anh/591.webp",
+   "bds": [
+    "This is a good chance to buy land.",
+    "(Đây là cơ hội tốt để mua đất.)"
+   ],
+   "b": 495.23,
+   "ch": 499.2,
+   "d": 502.2
   },
   {
    "q": "immediately  /ɪˈmiː.di.ət.li/",
@@ -265,9 +370,14 @@
     "(Chúng ta cần rời đi ngay lập tức.)"
    ],
    "m": "Đứng sau động từ: leave immediately. · Gần nghĩa: right away, at once. · Tính từ: immediate.",
-   "b": 342.87,
-   "ch": 346.92,
-   "d": 349.92
+   "anh": "anh/592.webp",
+   "bds": [
+    "Call me immediately if the owner lowers the price.",
+    "(Gọi tôi ngay lập tức nếu chủ nhà hạ giá.)"
+   ],
+   "b": 519.36,
+   "ch": 523.41,
+   "d": 526.41
   },
   {
    "q": "life  /laɪf/",
@@ -277,9 +387,14 @@
     "(Cuộc sống ngắn ngủi.)"
    ],
    "m": "in my life: trong đời tôi. · daily life: cuộc sống hằng ngày. · Số nhiều: lives. Động từ: live.",
-   "b": 359.26,
-   "ch": 363.15,
-   "d": 366.15
+   "anh": "anh/593.webp",
+   "bds": [
+    "A house with a garden makes life better.",
+    "(Nhà có vườn làm cuộc sống tốt hơn.)"
+   ],
+   "b": 545.44,
+   "ch": 549.33,
+   "d": 552.33
   },
   {
    "q": "meet  /miːt/",
@@ -289,9 +404,14 @@
     "(Rất vui được gặp bạn.)"
    ],
    "m": "meet + người: gặp ai (không có \"with\" khi gặp lần đầu). · meet up: hẹn gặp. · Quá khứ: met. Danh từ: meeting.",
-   "b": 374.34,
-   "ch": 378.1,
-   "d": 381.1
+   "anh": "anh/594.webp",
+   "bds": [
+    "Let's meet at the land at nine o'clock.",
+    "(Mình gặp nhau ở lô đất lúc chín giờ nhé.)"
+   ],
+   "b": 568.88,
+   "ch": 572.64,
+   "d": 575.64
   },
   {
    "q": "health  /helθ/",
@@ -301,9 +421,14 @@
     "(Sức khỏe rất quan trọng.)"
    ],
    "m": "good / bad health: sức khoẻ tốt / kém. · health care: chăm sóc sức khoẻ. · Tính từ: healthy.",
-   "b": 388.51,
-   "ch": 391.9,
-   "d": 394.9
+   "anh": "anh/595.webp",
+   "bds": [
+    "Fresh air near the lake is good for your health.",
+    "(Không khí trong lành gần hồ tốt cho sức khỏe.)"
+   ],
+   "b": 591.28,
+   "ch": 594.67,
+   "d": 597.67
   },
   {
    "q": "human  /ˈhjuː.mən/",
@@ -313,9 +438,14 @@
     "(Con người cần nước.)"
    ],
    "m": "human beings: loài người. · human rights: quyền con người. · the human body: cơ thể người.",
-   "b": 403.1,
-   "ch": 406.92,
-   "d": 409.92
+   "anh": "anh/596.webp",
+   "bds": [
+    "A human agent explains better than a website.",
+    "(Người môi giới thật giải thích dễ hiểu hơn trang mạng.)"
+   ],
+   "b": 614.5,
+   "ch": 618.32,
+   "d": 621.32
   },
   {
    "q": "robot  /ˈroʊ.bɑːt/",
@@ -325,9 +455,14 @@
     "(Rô-bốt có thể thực hiện nhiều nhiệm vụ.)"
    ],
    "m": "a cleaning robot: rô-bốt lau nhà. · robots in factories: rô-bốt trong nhà máy. · Nhấn âm đầu: RÂU-bo(t).",
-   "b": 420.13,
-   "ch": 423.91,
-   "d": 426.91
+   "anh": "anh/597.webp",
+   "bds": [
+    "A robot can't show you the land like I can.",
+    "(Người máy không dẫn anh đi xem đất được như tôi.)"
+   ],
+   "b": 640.7,
+   "ch": 644.48,
+   "d": 647.48
   },
   {
    "q": "intelligent  /ɪnˈtel.ə.dʒənt/",
@@ -337,9 +472,14 @@
     "(Cô ấy là một học sinh rất thông minh.)"
    ],
    "m": "an intelligent student / choice: học sinh / lựa chọn thông minh. · Danh từ: intelligence (AI = artificial intelligence). · Gần nghĩa: smart, clever.",
-   "b": 437.39,
-   "ch": 441.53,
-   "d": 444.53
+   "anh": "anh/598.webp",
+   "bds": [
+    "An intelligent buyer checks the papers first.",
+    "(Người mua thông minh kiểm tra giấy tờ trước.)"
+   ],
+   "b": 666.78,
+   "ch": 670.92,
+   "d": 673.92
   },
   {
    "q": "employee  /ɪmˈplɔɪ.iː/",
@@ -349,9 +489,14 @@
     "(Anh ấy là một nhân viên chăm chỉ.)"
    ],
    "m": "employer: người chủ; employee: người làm thuê. · employ (động từ) = thuê người. · Nhấn âm 2: im-PLOI-i.",
-   "b": 453.75,
-   "ch": 457.9,
-   "d": 460.9
+   "anh": "anh/599.webp",
+   "bds": [
+    "Our employees show land every weekend.",
+    "(Nhân viên của chúng tôi dẫn khách xem đất mỗi cuối tuần.)"
+   ],
+   "b": 692.27,
+   "ch": 696.42,
+   "d": 699.42
   },
   {
    "q": "carefully  /ˈker.fəl.i/",
@@ -361,9 +506,14 @@
     "(Xin hãy lái xe cẩn thận.)"
    ],
    "m": "Đứng sau động từ: drive carefully, read carefully. · Tính từ: careful. · Trái nghĩa: carelessly.",
-   "b": 471.1,
-   "ch": 474.66,
-   "d": 477.66
+   "anh": "anh/600.webp",
+   "bds": [
+    "Read the contract carefully before you sign.",
+    "(Đọc hợp đồng cẩn thận trước khi ký.)"
+   ],
+   "b": 719.02,
+   "ch": 722.58,
+   "d": 725.58
   },
   {
    "q": "player  /ˈpleɪ.ɚ/",
@@ -373,9 +523,14 @@
     "(Anh ấy là một cầu thủ bóng đá tuyệt vời.)"
    ],
    "m": "a football / tennis player: cầu thủ bóng đá / người chơi quần vợt. · a key player: nhân tố chính. · Động từ gốc: play.",
-   "b": 486.44,
-   "ch": 490.02,
-   "d": 493.02
+   "anh": "anh/601.webp",
+   "bds": [
+    "He is a big player in the land market.",
+    "(Ông ấy là một tay chơi lớn trên thị trường đất.)"
+   ],
+   "b": 743.11,
+   "ch": 746.69,
+   "d": 749.69
   },
   {
    "q": "basketball  /ˈbæs.kɪt.bɑːl/",
@@ -385,9 +540,14 @@
     "(Họ đang chơi bóng rổ.)"
    ],
    "m": "play basketball: chơi bóng rổ (không có \"the\"). · a basketball court: sân bóng rổ. · Nhấn âm đầu.",
-   "b": 503.33,
-   "ch": 507.42,
-   "d": 510.42
+   "anh": "anh/602.webp",
+   "bds": [
+    "The lot is next to a basketball court.",
+    "(Lô đất ở cạnh một sân bóng rổ.)"
+   ],
+   "b": 768.23,
+   "ch": 772.32,
+   "d": 775.32
   },
   {
    "q": "among  /əˈmʌŋ/",
@@ -397,9 +557,14 @@
     "(Cô ấy nằm trong số những học sinh giỏi nhất.)"
    ],
    "m": "among + nhóm ≥ 3: among friends. · between + 2 người/vật. · among the best: thuộc hàng tốt nhất.",
-   "b": 518.29,
-   "ch": 522.07,
-   "d": 525.07
+   "anh": "anh/603.webp",
+   "bds": [
+    "This lot is among the cheapest in the area.",
+    "(Lô này nằm trong số rẻ nhất khu vực.)"
+   ],
+   "b": 791.18,
+   "ch": 794.96,
+   "d": 797.96
   },
   {
    "q": "anyone  /ˈen.i.wʌn/",
@@ -409,9 +574,14 @@
     "(Có ai biết câu trả lời không?)"
    ],
    "m": "Câu hỏi / phủ định: Does anyone know? / I didn't see anyone. · Câu khẳng định = bất kỳ ai: Anyone can do it. · Gần nghĩa: anybody.",
-   "b": 535.02,
-   "ch": 538.75,
-   "d": 541.75
+   "anh": "anh/604.webp",
+   "bds": [
+    "Has anyone called about the land in Thanh Xuan?",
+    "(Có ai gọi hỏi về lô đất ở Thanh Xuân chưa?)"
+   ],
+   "b": 816.15,
+   "ch": 819.88,
+   "d": 822.88
   },
   {
    "q": "cook  /kʊk/",
@@ -421,9 +591,14 @@
     "(Anh ấy là một đầu bếp giỏi.)"
    ],
    "m": "cook dinner / rice: nấu bữa tối / cơm. · a good cook: người nấu giỏi (KHÔNG nói \"cooker\" – cooker là cái nồi/bếp). · cooking: việc nấu ăn.",
-   "b": 550.87,
-   "ch": 554.1,
-   "d": 557.1
+   "anh": "anh/605.webp",
+   "bds": [
+    "There is a big kitchen, so you can cook for the whole family.",
+    "(Có bếp rộng nên anh nấu cho cả nhà được.)"
+   ],
+   "b": 841.78,
+   "ch": 845.01,
+   "d": 848.01
   },
   {
    "q": "call  /kɑːl/",
@@ -433,9 +608,14 @@
     "(Tôi sẽ gọi cho bạn sau.)"
    ],
    "m": "call + người: gọi điện cho ai. · call back: gọi lại. · make / get a call: gọi / nhận cuộc gọi.",
-   "b": 566.64,
-   "ch": 570.31,
-   "d": 573.31
+   "anh": "anh/606.webp",
+   "bds": [
+    "Call me when you want to see the land.",
+    "(Gọi cho tôi khi anh muốn xem đất.)"
+   ],
+   "b": 868.03,
+   "ch": 871.7,
+   "d": 874.7
   },
   {
    "q": "cry  /kraɪ/",
@@ -445,9 +625,14 @@
     "(Đừng khóc.)"
    ],
    "m": "cry for + N: khóc vì / đòi. · cry out: kêu to. · Quá khứ: cried.",
-   "b": 582.75,
-   "ch": 586.46,
-   "d": 589.46
+   "anh": "anh/607.webp",
+   "bds": [
+    "Don't cry over the lot you missed. Another one will come.",
+    "(Đừng tiếc lô đã lỡ. Sẽ có lô khác.)"
+   ],
+   "b": 891.72,
+   "ch": 895.43,
+   "d": 898.43
   },
   {
    "q": "buy  /baɪ/",
@@ -457,9 +642,14 @@
     "(Tôi muốn mua một chiếc ô tô mới.)"
    ],
    "m": "buy + N + for + người: mua cái gì cho ai. · buy from + người: mua của ai. · Quá khứ: bought. Người mua: buyer.",
-   "b": 596.64,
-   "ch": 600.29,
-   "d": 603.29
+   "anh": "anh/608.webp",
+   "bds": [
+    "Buy land where people want to live.",
+    "(Hãy mua đất ở nơi người ta muốn sống.)"
+   ],
+   "b": 916.04,
+   "ch": 919.69,
+   "d": 922.69
   },
   {
    "q": "difficult  /ˈdɪf.ə.kəlt/",
@@ -469,9 +659,14 @@
     "(Bài tập này khó.)"
    ],
    "m": "It is difficult to + V: khó để làm gì. · difficult for + người: khó với ai. · Danh từ: difficulty. Trái nghĩa: easy.",
-   "b": 611.66,
-   "ch": 615.97,
-   "d": 618.97
+   "anh": "anh/609.webp",
+   "bds": [
+    "It is difficult to find a cheap lot near the city.",
+    "(Khó tìm được lô rẻ gần thành phố.)"
+   ],
+   "b": 938.89,
+   "ch": 943.2,
+   "d": 946.2
   },
   {
    "q": "careful  /ˈker.fəl/",
@@ -481,9 +676,14 @@
     "(Hãy cẩn thận!)"
    ],
    "m": "Be careful!: Cẩn thận! · be careful with / of + N: cẩn thận với. · Trạng từ: carefully. Trái nghĩa: careless.",
-   "b": 627.06,
-   "ch": 630.63,
-   "d": 633.63
+   "anh": "anh/610.webp",
+   "bds": [
+    "Be careful with land that has no red book.",
+    "(Cẩn thận với đất chưa có sổ đỏ.)"
+   ],
+   "b": 963.24,
+   "ch": 966.81,
+   "d": 969.81
   },
   {
    "q": "finish  /ˈfɪn.ɪʃ/",
@@ -493,9 +693,14 @@
     "(Bạn đã làm xong bài tập về nhà chưa?)"
    ],
    "m": "finish + V-ing: làm xong việc gì. · finish + N: hoàn thành cái gì. · Gần nghĩa: complete.",
-   "b": 639.71,
-   "ch": 643.89,
-   "d": 646.89
+   "anh": "anh/611.webp",
+   "bds": [
+    "We finished the paperwork in one week.",
+    "(Chúng tôi làm xong giấy tờ trong một tuần.)"
+   ],
+   "b": 984.54,
+   "ch": 988.72,
+   "d": 991.72
   },
   {
    "q": "happiness  /ˈhæp.i.nəs/",
@@ -505,9 +710,14 @@
     "(Hạnh phúc là một trạng thái tinh thần.)"
    ],
    "m": "Danh từ không đếm được: happiness (không có \"a\"). · Tính từ: happy. Trái nghĩa: unhappiness. · find happiness: tìm thấy hạnh phúc.",
-   "b": 656.98,
-   "ch": 661.24,
-   "d": 664.24
+   "anh": "anh/612.webp",
+   "bds": [
+    "A home of your own brings happiness.",
+    "(Có nhà của riêng mình mang lại hạnh phúc.)"
+   ],
+   "b": 1009.95,
+   "ch": 1014.21,
+   "d": 1017.21
   },
   {
    "q": "instruction  /ɪnˈstrʌk.ʃən/",
@@ -517,9 +727,14 @@
     "(Hãy làm theo hướng dẫn cẩn thận.)"
    ],
    "m": "follow the instructions: làm theo hướng dẫn. · Thường dùng số nhiều: instructions. · Động từ: instruct.",
-   "b": 673.78,
-   "ch": 678.16,
-   "d": 681.16
+   "anh": "anh/613.webp",
+   "bds": [
+    "Follow my instructions to find the land.",
+    "(Làm theo chỉ dẫn của tôi để tìm đến lô đất.)"
+   ],
+   "b": 1034.81,
+   "ch": 1039.19,
+   "d": 1042.19
   },
   {
    "q": "mistake  /mɪˈsteɪk/",
@@ -529,9 +744,14 @@
     "(Tôi đã mắc một lỗi.)"
    ],
    "m": "make a mistake: mắc lỗi (KHÔNG nói \"do a mistake\"). · by mistake: do nhầm. · a big mistake: sai lầm lớn.",
-   "b": 690.68,
-   "ch": 694.61,
-   "d": 697.61
+   "anh": "anh/614.webp",
+   "bds": [
+    "Buying without seeing the land is a big mistake.",
+    "(Mua mà không xem đất là một sai lầm lớn.)"
+   ],
+   "b": 1060.46,
+   "ch": 1064.39,
+   "d": 1067.39
   },
   {
    "q": "inform  /ɪnˈfɔːrm/",
@@ -541,9 +761,14 @@
     "(Xin vui lòng thông báo cho chúng tôi về bất kỳ thay đổi nào.)"
    ],
    "m": "inform + người + of / about + N: báo cho ai biết điều gì. · inform + người + that… · Danh từ: information.",
-   "b": 705.95,
-   "ch": 710.02,
-   "d": 713.02
+   "anh": "anh/615.webp",
+   "bds": [
+    "I will inform you when the price changes.",
+    "(Tôi sẽ báo anh khi giá thay đổi.)"
+   ],
+   "b": 1084.93,
+   "ch": 1089.0,
+   "d": 1092.0
   },
   {
    "q": "prepare  /prɪˈper/",
@@ -553,9 +778,14 @@
     "(Tôi cần chuẩn bị cho cuộc họp.)"
    ],
    "m": "prepare for + N: chuẩn bị cho. · prepare + N: chuẩn bị cái gì. · be prepared to + V: sẵn sàng làm gì.",
-   "b": 724.87,
-   "ch": 728.85,
-   "d": 731.85
+   "anh": "anh/616.webp",
+   "bds": [
+    "Prepare your ID card for the contract.",
+    "(Chuẩn bị căn cước cho hợp đồng nhé.)"
+   ],
+   "b": 1111.95,
+   "ch": 1115.93,
+   "d": 1118.93
   },
   {
    "q": "student  /ˈstuː.dənt/",
@@ -565,9 +795,14 @@
     "(Anh ấy là một học sinh giỏi.)"
    ],
    "m": "a university student: sinh viên đại học. · a good student: học sinh giỏi. · Động từ: study.",
-   "b": 740.34,
-   "ch": 744.46,
-   "d": 747.46
+   "anh": "anh/617.webp",
+   "bds": [
+    "This area has many students, so rooms rent fast.",
+    "(Khu này nhiều sinh viên nên phòng cho thuê nhanh.)"
+   ],
+   "b": 1135.16,
+   "ch": 1139.28,
+   "d": 1142.28
   },
   {
    "q": "remind  /rɪˈmaɪnd/",
@@ -577,9 +812,14 @@
     "(Xin vui lòng nhắc nhở tôi sau.)"
    ],
    "m": "remind + người + to + V: nhắc ai làm gì. · remind + người + of + N: làm ai nhớ tới. · Danh từ: reminder.",
-   "b": 756.31,
-   "ch": 760.33,
-   "d": 763.33
+   "anh": "anh/618.webp",
+   "bds": [
+    "Please remind me to call the owner.",
+    "(Nhắc tôi gọi cho chủ đất nhé.)"
+   ],
+   "b": 1160.99,
+   "ch": 1165.01,
+   "d": 1168.01
   },
   {
    "q": "client  /ˈklaɪ.ənt/",
@@ -589,9 +829,14 @@
     "(Chúng tôi có một cuộc họp với khách hàng.)"
    ],
    "m": "meet a client: gặp khách. · a regular client: khách quen. · client: khách dùng dịch vụ; customer: khách mua hàng.",
-   "b": 771.72,
-   "ch": 775.81,
-   "d": 778.81
+   "anh": "anh/619.webp",
+   "bds": [
+    "My client wants a lot near the main road.",
+    "(Khách của tôi muốn một lô gần đường lớn.)"
+   ],
+   "b": 1183.68,
+   "ch": 1187.77,
+   "d": 1190.77
   },
   {
    "q": "team  /tiːm/",
@@ -601,9 +846,14 @@
     "(Anh ấy là một thành viên của đội chúng tôi.)"
    ],
    "m": "a member of the team: thành viên của đội. · work as a team: làm việc nhóm. · teamwork: tinh thần đồng đội.",
-   "b": 788.02,
-   "ch": 791.35,
-   "d": 794.35
+   "anh": "anh/620.webp",
+   "bds": [
+    "Our team sold ten lots this month.",
+    "(Nhóm chúng tôi bán được mười lô tháng này.)"
+   ],
+   "b": 1208.54,
+   "ch": 1211.87,
+   "d": 1214.87
   }
  ]
 });
